@@ -1,0 +1,13 @@
+# DS1 run record (template)
+- Run ID / date / owner / review status:
+- Research question:
+- Dataset URL, version, license, source SHA-256:
+- Signal mode, sampling rate, channels, gestures and label mapping:
+- Subject/trial/session IDs, exclusions, audit evidence:
+- Split protocol and leakage checks:
+- Notebook path/version, Git commit, environment, seed:
+- Preprocessing, features, model, fitting/tuning scope:
+- Evaluation support, metrics and units, uncertainty:
+- Results, negative findings, limitations:
+- Artifact path or approved external reference, bytes, SHA-256:
+- Reviewer / decision IDs / follow-up:
