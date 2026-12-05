@@ -1,0 +1,2 @@
+# MyoWare hardware
+W07 bench-only. Verify inventory, revision, output mode RAW/RECT/ENV, power and isolation, wiring, ADC timing and serial integrity before any participant connection. No human acquisition without safety/ethics approvals. Store bench logs and approved evidence in experiments/; implementation in firmware/ and src/acquisition/. Do not treat public-dataset pipeline as validated hardware configuration.

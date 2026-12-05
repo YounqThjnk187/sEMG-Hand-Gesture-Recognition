@@ -20,3 +20,15 @@ models/**
 private/
 *.pem
 *.key
+# Additional local/sensitive artifacts (not a substitute for review)
+**/raw_data/
+**/participant_data/
+**/consent_forms/
+*.mat
+*.tdms
+*.h5
+*.hdf5
+*.npy
+*.npz
+kaggle.json
+# ZIP remains tracked via Git LFS when explicitly approved.
