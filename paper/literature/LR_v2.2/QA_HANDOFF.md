@@ -1,0 +1,7 @@
+# QA and next steps
+12 technical domains per candidate: cohort; sensors/rate/mode; preprocessing; split suitability; leakage controls; model/threshold selection; metric denominators; generalization; online/real-time evidence; reproducibility access; uncertainty; bounded conclusions. Yes/Partial/Unclear/No/Not applicable/Pending. No composite score. 19 scoped preliminary QA papers, 28 pending, all independent reviewer decisions pending.
+1. Audit exact LR034 publisher PDF figures, data availability and threshold fit; LR047 final publication and tuning support.
+2. Revisit remaining 24 unassessed and 4 indexed-only records, including source dataset LR041/LR042. Preserve DS2 force code uncertainty.
+3. Separate FWR (false Active/Rest windows), FER (contiguous false events/Rest min), duration (hop×run length, censoring explicit), active→Rest/Unknown, coverage and accepted-command accuracy. Distinguish pre/post-active Rest and OOD; cue-defined Rest not physiological truth. Use held-out splits, fold-local fit and fixed calibration budgets; no target-derived tuning for zero-shot.
+4. Complete formal database searches and citation tracing, then reviewer A/B screening and consensus. No fabricated PRISMA counts. If only two participants, limit claims to feasibility and within-participant/session performance.
+5. Review proposed G02/G01 with GVHD before protocol freeze. D20/D21 remain NO-GO for human acquisition before safety/ethics and mode verification.
