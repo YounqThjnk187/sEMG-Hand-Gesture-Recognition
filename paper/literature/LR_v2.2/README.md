@@ -6,3 +6,6 @@
 - Five web PDF screenshot attempts failed; text extraction available. Local LR023/LR027 figures re-rendered. Reviewer A/B and consensus pending throughout.
 - [Evidence and prior art](EVIDENCE_SYNTHESIS.md), [QA and handoff](QA_HANDOFF.md), [New record](NEW_RECORD.csv).
 - No change to RESEARCH_DECISIONS, EXPERIMENT_PROTOCOL or human acquisition gate. No new PDF copies, no LFS change.
+
+## Current follow-up (2026-12-11)
+See [exit register](EXIT_REGISTER_03.md), [latest status snapshot](QA_STATUS_SNAPSHOT_04.csv), [fourth delta](QA_DOMAIN_DELTA_04.csv) and [citation candidates](CITATION_CANDIDATES_03.csv). Original counts above are historical. Current proposed preliminary QA coverage: 370/564; 194 pending. Reconciliation utility applies four deltas; independent review and final inclusion remain open.
