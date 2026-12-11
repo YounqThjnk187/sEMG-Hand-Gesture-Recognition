@@ -12,3 +12,6 @@ See [exit register](EXIT_REGISTER_03.md), [latest status snapshot](QA_STATUS_SNA
 
 ## Pass 05 — tested integration
 [Integration and review handoff](INTEGRATION_HANDOFF_05.md) · [Latest QA snapshot](QA_STATUS_SNAPSHOT_05.csv) · [DOI-verified candidates](CITATION_CANDIDATES_05.csv). Current 378/564 preliminary domains; 186 pending. Earlier counts are historical. Five-delta script and six local tests passed; see handoff for reproducibility and remaining gates.
+
+## Pass 06 — deeper source extraction
+[Evidence and integration handoff](INTEGRATION_HANDOFF_06.md) · [Latest QA snapshot](QA_STATUS_SNAPSHOT_06.csv) · [Sixth delta](QA_DOMAIN_DELTA_06.csv). 414/564 non-pending preliminary QA domains; 150 pending. Six-delta reconciliation and six local tests passed. Earlier counts are historical. Independent review, database exports, and final inclusion remain open.
