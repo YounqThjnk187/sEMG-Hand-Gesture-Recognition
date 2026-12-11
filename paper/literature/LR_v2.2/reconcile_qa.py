@@ -46,9 +46,9 @@ def main():
     args = p.parse_args()
     if args.output.exists() or args.output.resolve() == args.original.resolve():
         p.error("Output must be a new file; preserve the original")
-    deltas = [args.delta_dir / n for n in ("QA_DOMAIN_DELTA.csv","QA_DOMAIN_DELTA_02.csv","QA_DOMAIN_DELTA_03.csv","QA_DOMAIN_DELTA_04.csv","QA_DOMAIN_DELTA_05.csv","QA_DOMAIN_DELTA_06.csv")]
+    deltas = [args.delta_dir / n for n in ("QA_DOMAIN_DELTA.csv","QA_DOMAIN_DELTA_02.csv","QA_DOMAIN_DELTA_03.csv","QA_DOMAIN_DELTA_04.csv","QA_DOMAIN_DELTA_05.csv","QA_DOMAIN_DELTA_06.csv","QA_DOMAIN_DELTA_07.csv")]
     cols, rows = reconcile(args.original, deltas)
-    _, snapshot = load(args.delta_dir / "QA_STATUS_SNAPSHOT_06.csv")
+    _, snapshot = load(args.delta_dir / "QA_STATUS_SNAPSHOT_07.csv")
     if len(snapshot)!=564 or {key(r):r["Assistant preliminary after delta chain"] for r in snapshot} != {key(r):r[STAT] for r in rows}:
         raise ValueError("Snapshot mismatch; no output written")
     with args.output.open("x", encoding="utf-8-sig", newline="") as f:

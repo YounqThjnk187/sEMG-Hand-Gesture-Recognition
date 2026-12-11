@@ -15,3 +15,6 @@ See [exit register](EXIT_REGISTER_03.md), [latest status snapshot](QA_STATUS_SNA
 
 ## Pass 06 — deeper source extraction
 [Evidence and integration handoff](INTEGRATION_HANDOFF_06.md) · [Latest QA snapshot](QA_STATUS_SNAPSHOT_06.csv) · [Sixth delta](QA_DOMAIN_DELTA_06.csv). 414/564 non-pending preliminary QA domains; 150 pending. Six-delta reconciliation and six local tests passed. Earlier counts are historical. Independent review, database exports, and final inclusion remain open.
+
+## Pass 07 — deeper evidence and formal search preparation
+[Current handoff](INTEGRATION_HANDOFF_07.md) · [QA snapshot](QA_STATUS_SNAPSHOT_07.csv) · [Version-family audit](VERSION_FAMILY_AUDIT_07.csv) · [PubMed exporter](pubmed_export.py). 447/564 non-pending preliminary domains; 117 pending. All seven deltas reconciled and six local QA tests passed. PubMed exporter tested with offline fixtures only; live database exports and independent review still pending.
