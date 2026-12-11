@@ -9,3 +9,6 @@
 
 ## Current follow-up (2026-12-11)
 See [exit register](EXIT_REGISTER_03.md), [latest status snapshot](QA_STATUS_SNAPSHOT_04.csv), [fourth delta](QA_DOMAIN_DELTA_04.csv) and [citation candidates](CITATION_CANDIDATES_03.csv). Original counts above are historical. Current proposed preliminary QA coverage: 370/564; 194 pending. Reconciliation utility applies four deltas; independent review and final inclusion remain open.
+
+## Pass 05 — tested integration
+[Integration and review handoff](INTEGRATION_HANDOFF_05.md) · [Latest QA snapshot](QA_STATUS_SNAPSHOT_05.csv) · [DOI-verified candidates](CITATION_CANDIDATES_05.csv). Current 378/564 preliminary domains; 186 pending. Earlier counts are historical. Five-delta script and six local tests passed; see handoff for reproducibility and remaining gates.
