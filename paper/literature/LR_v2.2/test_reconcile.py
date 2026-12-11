@@ -13,7 +13,7 @@ def write(p,cols,rows):
 def main():
     original, directory=map(Path,sys.argv[1:3]); original=original.resolve();directory=directory.resolve()
     script=directory/'reconcile_qa.py'; original_hash=hashlib.sha256(original.read_bytes()).hexdigest()
-    names=['QA_DOMAIN_DELTA.csv']+[f'QA_DOMAIN_DELTA_{i:02d}.csv' for i in range(2,7)]+['QA_STATUS_SNAPSHOT_06.csv']
+    names=['QA_DOMAIN_DELTA.csv']+[f'QA_DOMAIN_DELTA_{i:02d}.csv' for i in range(2,8)]+['QA_STATUS_SNAPSHOT_07.csv']
     def run(src,out,d):return subprocess.run([sys.executable,str(script),str(src),str(out),'--delta-dir',str(d)],capture_output=True,text=True)
     with tempfile.TemporaryDirectory() as tmp:
         t=Path(tmp); ds=t/'deltas';ds.mkdir();
@@ -22,7 +22,7 @@ def main():
         h,base=read(original);h2,result=read(o);assert h==h2 and len(result)==len(base)==564
         immutable=['LR ID','Domain','Question','Reviewer A','Reviewer B','Consensus']
         assert all(all(a[c]==b[c] for c in immutable) for a,b in zip(base,result))
-        assert Counter(r['Assistant preliminary'] for r in result)=={'Yes':114,'Partial':206,'Unclear':53,'No':9,'Not applicable':32,'Pending':150}
+        assert Counter(r['Assistant preliminary'] for r in result)=={'Yes':126,'Partial':224,'Unclear':53,'No':12,'Not applicable':32,'Pending':117}
         assert hashlib.sha256(original.read_bytes()).hexdigest()==original_hash
         print('PASS exact full-CSV reconciliation, row keys, immutable columns, expected distribution, original hash')
         before=o.read_bytes();assert run(original,o,ds).returncode!=0 and o.read_bytes()==before
