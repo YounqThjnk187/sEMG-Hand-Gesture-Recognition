@@ -32,3 +32,9 @@ See [exit register](EXIT_REGISTER_03.md), [latest status snapshot](QA_STATUS_SNA
 ## Pass 09 snapshot correction and Pass 10
 [Pass 10 integration handoff](INTEGRATION_HANDOFF_10.md) · [Exit register](EXIT_REGISTER_10.md) · [QA delta](QA_DOMAIN_DELTA_10.csv) · [QA snapshot](QA_STATUS_SNAPSHOT_10.csv) · [Methodology delta](METHODS_DELTA_10.csv) · [Claim evidence delta](CLAIM_EVIDENCE_DELTA_10.csv) · [Source access delta](SOURCE_ACCESS_DELTA_10.csv).
 Pass09 snapshot is regenerated from Pass08 + delta09 because the snapshot committed in PR #14 did not reflect its delta. Pass10 adds 40 preliminary judgments. Final distribution: 147 Yes, 277 Partial, 75 Unclear, 28 No, 37 Not applicable, 0 Pending. All 564 domains have a preliminary status; this is not a quality pass rate or final consensus. LR020/LR030/LR044 remain abstract-only and their affected domains are Unclear.
+
+
+## Pass 11 — targeted evidence recovery and search preflight
+[Pass 11 integration handoff](INTEGRATION_HANDOFF_11.md) · [Exit register](EXIT_REGISTER_11.md) · [QA delta](QA_DOMAIN_DELTA_11.csv) · [QA snapshot](QA_STATUS_SNAPSHOT_11.csv) · [Methodology delta](METHODS_DELTA_11.csv) · [Claim evidence delta](CLAIM_EVIDENCE_DELTA_11.csv) · [Source access delta](SOURCE_ACCESS_DELTA_11.csv) · [Search protocol reconciliation](SEARCH_PROTOCOL_RECONCILIATION_11.md).
+
+Pass11 retrieves a public first-author dissertation chapter companion for LR030 and adds selected publisher-indexed evidence for LR044; LR020 full text remains unavailable. Preliminary QA distribution: 150 Yes, 278 Partial, 70 Unclear, 29 No, 37 Not applicable, 0 Pending. The original proceedings PDF for LR030 remains pending. The formal search protocol is not yet frozen; exporter drift was identified and no live database exports, deduplication, citation tracing or PRISMA counts were produced. Reviewer A/B and consensus remain pending.
