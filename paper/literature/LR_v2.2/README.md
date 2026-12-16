@@ -44,3 +44,13 @@ Pass11 retrieves a public first-author dissertation chapter companion for LR030 
 [Pass 12 handoff](PASS12_HANDOFF.md) · [Exit register](EXIT_REGISTER_12.md) · [Platform query matrix](SEARCH_QUERY_MATRIX_12.md) · [Targeted access recheck](ACCESS_RECHECK_12.md) · [Pass 11 erratum](PASS11_ERRATUM_12.md).
 
 Pass12 translates the two §6 formal-search blocks to PubMed, IEEE Xplore, Scopus and Web of Science Core Collection and aligns the PubMed exporter. The query matrix is draft pending team/GVHD approval. No live export, deduplication, citation tracing or PRISMA counts were produced. LR020 and LR044 full texts and the original LR030 proceedings PDF remain unavailable; no QA status changed. Pass11's stale-cutoff statement is corrected: the main-branch exporter default at PR #16 was 2026-12-16, not 2026-12-11.
+
+
+## Pass 13 — targeted evidence recovery and formal-search approval
+[Pass 13 handoff](PASS13_HANDOFF.md) · [Exit register](EXIT_REGISTER_13.md) · [Source access recheck](ACCESS_RECHECK_13.md) · [Search approval record](SEARCH_APPROVAL_13.md) · [Source access delta](SOURCE_ACCESS_DELTA_13.csv).
+
+Pass13 recovered the full publisher PDF for LR034, the publisher-hosted article-in-press PDF for LR003, verified the NEMAR BIDS-EMG derivative for LR041, and recovered additional publisher-indexed snippets for LR044 (not full methods or full text). LR034's revised sampling rate, split hierarchy, OOD interpretation and rejection/latency trade-offs are documented; LR003's high-fidelity 3–4 channel results and article-in-press version caveat are documented; LR041's BIDS version, CC-BY-4.0 license, raw-vs-filtered distinction and source-family relationship are documented. Raw datasets were not downloaded or independently hashed.
+
+The user confirmed approval of the two Pass12 search blocks and no publication-year, language or document-type filters. This records scope approval only: no live database searches, exports, deduplication, citation tracing or PRISMA counts have yet been produced. The PubMed exporter still requires a project contact email; IEEE Xplore, Scopus and Web of Science access/settings remain to be confirmed.
+
+No Pass13 QA status changes. The Pass11 preliminary distribution remains 150 Yes, 278 Partial, 70 Unclear, 29 No and 37 Not applicable across 564 domains. Reviewer A/B and Consensus remain Pending. No original protocol, project context, research decisions, results log or task tracker changed. Human data collection remains NO-GO; LR v2.3 has not started.
