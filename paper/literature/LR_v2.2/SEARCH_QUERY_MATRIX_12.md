@@ -2,7 +2,11 @@
 
 Date prepared: 2026-12-16  
 Governing source: `LR_v2.3_PENDING_CLOSURE.md`, §6 (prepared, NOT executed).  
-Status: **Draft for team/GVHD review; not approved for live database execution.**
+Status: **Scope approved by user confirmation recorded in SEARCH_APPROVAL_13.md; live database execution still pending.**
+
+## Approval status update — 2026-12-16
+
+The user confirmed approval of the exact two conceptual blocks in this matrix and no publication-year, language or document-type restrictions. This is recorded in SEARCH_APPROVAL_13.md. The query strings below are unchanged. This approval does not mean that live platform syntax has been tested, database searches have run, or institutional access to IEEE Xplore, Scopus and Web of Science Core Collection has been confirmed. See PUBMED_EXECUTION_GUIDE_14.md for the local PubMed export handoff.
 
 ## 1. Scope preserved from §6
 
