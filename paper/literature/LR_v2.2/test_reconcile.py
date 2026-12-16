@@ -22,7 +22,7 @@ def main():
         h,base=read(original);h2,result=read(o);assert h==h2 and len(result)==len(base)==564
         immutable=['LR ID','Domain','Question','Reviewer A','Reviewer B','Consensus']
         assert all(all(a[c]==b[c] for c in immutable) for a,b in zip(base,result))
-        assert Counter(r['Assistant preliminary'] for r in result)=={'Yes':147,'Partial':277,'Unclear':75,'No':28,'Not applicable':37,'Pending':0}
+        assert Counter(r['Assistant preliminary'] for r in result)=={'Yes':147,'Partial':277,'Unclear':75,'No':28,'Not applicable':37}
         assert hashlib.sha256(original.read_bytes()).hexdigest()==original_hash
         print('PASS exact full-CSV reconciliation, row keys, immutable columns, expected distribution, original hash')
         before=o.read_bytes();assert run(original,o,ds).returncode!=0 and o.read_bytes()==before
