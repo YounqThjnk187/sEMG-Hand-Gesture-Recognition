@@ -86,7 +86,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('output', type=Path, help='New directory, not an existing export')
     p.add_argument('--email', required=True, help='Contact email for NCBI, not saved in the manifest')
-    p.add_argument('--cutoff', default='2026-12-11', help='Publication-date cutoff, YYYY-MM-DD; agree before formal execution')
+    p.add_argument('--cutoff', default='2026-12-16', help='Publication-date cutoff, YYYY-MM-DD; confirm before formal execution')
     a = p.parse_args()
     cutoff = dt.date.fromisoformat(a.cutoff).strftime('%Y/%m/%d')
     m = export(a.output, a.email, cutoff)
