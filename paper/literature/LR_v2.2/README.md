@@ -54,3 +54,11 @@ Pass13 recovered the full publisher PDF for LR034, the publisher-hosted article-
 The user confirmed approval of the two Pass12 search blocks and no publication-year, language or document-type filters. This records scope approval only: no live database searches, exports, deduplication, citation tracing or PRISMA counts have yet been produced. The PubMed exporter still requires a project contact email; IEEE Xplore, Scopus and Web of Science access/settings remain to be confirmed.
 
 No Pass13 QA status changes. The Pass11 preliminary distribution remains 150 Yes, 278 Partial, 70 Unclear, 29 No and 37 Not applicable across 564 domains. Reviewer A/B and Consensus remain Pending. No original protocol, project context, research decisions, results log or task tracker changed. Human data collection remains NO-GO; LR v2.3 has not started.
+
+
+## Pass 14 — citation candidates and PubMed execution handoff
+[Pass 14 handoff](PASS14_HANDOFF.md) · [Exit register](EXIT_REGISTER_14.md) · [Citation tracing](CITATION_TRACING_PASS14.md) · [Citation candidates](CITATION_CANDIDATES_13.csv) · [PubMed execution guide](PUBMED_EXECUTION_GUIDE_14.md).
+
+Pass14 recovered six additive forward-citation candidates CT09–CT14 from direct PMID matches in PubMed/PMC reference lists. Existing CT02, LR032 and LR034 links were cross-checked without duplicate rows. This is targeted citation-candidate discovery, not exhaustive backward/forward citation tracing. The two-block search scope is approved; the PubMed exporter passed all five offline fixture-test groups, but live NCBI E-utilities could not be reached from the current workspace. No live search counts, exports, checksums, deduplication or PRISMA counts are claimed. The guide provides the exact local Git Bash command to run the approved export; the user-supplied email is not stored in GitHub or the manifest.
+
+No QA status changed. The Pass11 distribution remains 150 Yes, 278 Partial, 70 Unclear, 29 No and 37 Not applicable across 564 domains. Reviewer A/B and Consensus remain Pending. No original protocol, project context, research decisions, results log or task tracker changed. Human data collection remains NO-GO; LR v2.3 has not started.
