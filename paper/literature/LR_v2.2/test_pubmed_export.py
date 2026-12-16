@@ -71,15 +71,16 @@ def main():
         assert all("[Date - Publication]" in q["term"] for q in manifest["queries"])
         print("PASS optional explicit publication-date filter is recorded")
 
-        for args in [
+        invalid_ranges = [
             (None, "2026-12-16"),
             ("2026-12-16", None),
             ("2027-01-01", "2026-12-16"),
             ("2026-13-01", "2026-12-16"),
-        ]:
+        ]
+        for index, args in enumerate(invalid_ranges):
             try:
-                export(root / "invalid_" + Path(str(args[0]) + str(args[1])), "reviewer@example.org", *args, fetch=valid_fetch)
-            except (ValueError, TypeError):
+                export(root / f"invalid_{index}", "reviewer@example.org", *args, fetch=valid_fetch)
+            except ValueError:
                 pass
             else:
                 raise AssertionError(f"invalid date range accepted: {args}")
