@@ -38,3 +38,9 @@ Pass09 snapshot is regenerated from Pass08 + delta09 because the snapshot commit
 [Pass 11 integration handoff](INTEGRATION_HANDOFF_11.md) · [Exit register](EXIT_REGISTER_11.md) · [QA delta](QA_DOMAIN_DELTA_11.csv) · [QA snapshot](QA_STATUS_SNAPSHOT_11.csv) · [Methodology delta](METHODS_DELTA_11.csv) · [Claim evidence delta](CLAIM_EVIDENCE_DELTA_11.csv) · [Source access delta](SOURCE_ACCESS_DELTA_11.csv) · [Search protocol reconciliation](SEARCH_PROTOCOL_RECONCILIATION_11.md).
 
 Pass11 retrieves a public first-author dissertation chapter companion for LR030 and adds selected publisher-indexed evidence for LR044; LR020 full text remains unavailable. Preliminary QA distribution: 150 Yes, 278 Partial, 70 Unclear, 29 No, 37 Not applicable, 0 Pending. The original proceedings PDF for LR030 remains pending. The formal search protocol is not yet frozen; exporter drift was identified and no live database exports, deduplication, citation tracing or PRISMA counts were produced. Reviewer A/B and consensus remain pending.
+
+
+## Pass 12 — formal-search preflight and access recheck
+[Pass 12 handoff](PASS12_HANDOFF.md) · [Exit register](EXIT_REGISTER_12.md) · [Platform query matrix](SEARCH_QUERY_MATRIX_12.md) · [Targeted access recheck](ACCESS_RECHECK_12.md) · [Pass 11 erratum](PASS11_ERRATUM_12.md).
+
+Pass12 translates the two §6 formal-search blocks to PubMed, IEEE Xplore, Scopus and Web of Science Core Collection and aligns the PubMed exporter. The query matrix is draft pending team/GVHD approval. No live export, deduplication, citation tracing or PRISMA counts were produced. LR020 and LR044 full texts and the original LR030 proceedings PDF remain unavailable; no QA status changed. Pass11's stale-cutoff statement is corrected: the main-branch exporter default at PR #16 was 2026-12-16, not 2026-12-11.
