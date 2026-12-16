@@ -14,7 +14,8 @@ Pass13 does not repeat the 564-domain QA assessment. It addresses source-access 
 1. **LR034:** Full publisher PDF recovered and inspected. The current version corrects the earlier 1 kHz/channel statement to 333.3 Hz/channel, distinguishes pooled-window leakage from repetition/session/LOPO results, reports calibration and residual high-confidence errors, and quantifies the rejection/latency trade-off. See ACCESS_RECHECK_13.md.
 2. **LR003:** Publisher-hosted article-in-press PDF recovered. Full acquisition, electrode, preprocessing, feature, subset-search and LOSO methods/results are now available. The PDF is explicitly unedited early access; nested global subset selection and final typeset-version equivalence remain unresolved.
 3. **LR041:** NEMAR BIDS-EMG derivative nm001228 v1.0.1, CC-BY-4.0 and its declared relationship to Mendeley Data v2 were verified from repository metadata. The BIDS event/participant metadata is accessible; raw BDF bytes were not downloaded or hashed.
-4. **Formal search approval:** The user confirmed approval of the two PR #17 search blocks and proceeding without publication-year, language or document-type filters. The approval record distinguishes this confirmation from a signed institutional memo and from unrelated human-data/ethics approvals.
+4. **LR044:** An additional ScienceDirect-indexed recheck exposed the abstract, Introduction and selected Dataset construction/Evaluation/Conclusions snippets. The 7:2:1 steady-state:RBT:IGT ratio and relative improvement ratios are recorded; full methods and end matter remain inaccessible.
+5. **Formal search approval:** The user confirmed approval of the two PR #17 search blocks and proceeding without publication-year, language or document-type filters. The approval record distinguishes this confirmation from a signed institutional memo and from unrelated human-data/ethics approvals.
 
 ## QA and project integrity
 
