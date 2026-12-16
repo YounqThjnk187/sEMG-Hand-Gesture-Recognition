@@ -104,11 +104,27 @@ The repository's .nemar/availability-report.json reports 41/41 declared files pr
 
 **Pass13 disposition:** Public BIDS access and CC-BY-4.0 metadata are now confirmed. A future dataset audit still needs to download the raw BDF objects, verify checksums, run BIDS/event validation across all 40 participants, compare event counts and gesture-code mapping against the source release, and retain the Mendeley/NEMAR version-family link. Do not treat the BIDS derivative as an independent second dataset.
 
-## 4. Items not changed
+## 4. LR044 — additional publisher-indexed recheck
+
+The ScienceDirect search-indexed publisher page now exposes the full abstract and Introduction plus selected snippets for Dataset construction, Evaluation of the dataset and automatic transition detection, Conclusions, CRediT and competing-interest statements. Direct page/PDF opening remains blocked in this environment.
+
+Newly confirmed from the publisher-indexed text:
+- The paper distinguishes rest-based transitions (RBT) from inter-gesture transitions (IGT), and studies both classification and finger-joint-angle regression.
+- The reported sample ratio is approximately 7:2:1 for steady state:RBT:IGT. Transitions were instructed to last 1.5 s; extracted durations averaged approximately 1.25 s.
+- The abstract reports relative accuracy-improvement ratios of 48.5% for R2G and 28.0% for IGT, and a 22.4% relative NRMSE reduction for regression. These are not absolute accuracy values.
+- The indexed Introduction describes transition states as structured regions between rest and gesture clusters and notes that direct inter-gesture transitions are distinct from rest-to-gesture transitions.
+
+Still not established: cohort size/demographics, electrode topology, sensor and sampling specifications, full filtering/features/model, split/grouping, uncertainty/denominators, and data/code availability. This is publisher-indexed selected text, not a verified full-text extraction. No QA status changes.
+
+Publisher sources:
+- https://www.sciencedirect.com/science/article/pii/S1746809426012383
+- https://www.sciencedirect.com/science/article/abs/pii/S1746809426012383
+
+## 5. Items not changed
 
 - LR020: no full text recovered in this pass.
 - LR030: the UNB thesis remains a companion/expanded source; original EMBC proceedings PDF still not recovered.
-- LR044: publisher-indexed selected text remains insufficient for full methods/end matter.
+- LR044: additional publisher-indexed sections were recovered, but full methods/end matter remain unavailable.
 - LR002 and LR042: no new full-text/raw-data or label-mapping resolution in this pass.
 - No citation tracing, live database search, deduplication or PRISMA counting was performed.
 - No QA status, Reviewer A, Reviewer B or Consensus field was changed.
