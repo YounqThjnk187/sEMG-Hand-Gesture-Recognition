@@ -22,3 +22,8 @@ See [exit register](EXIT_REGISTER_03.md), [latest status snapshot](QA_STATUS_SNA
 ## Pass 08 — full-text evidence and QA reconciliation
 [Pass 08 integration handoff](INTEGRATION_HANDOFF_08.md) · [Exit register](EXIT_REGISTER_08.md) · [QA delta](QA_DOMAIN_DELTA_08.csv) · [QA snapshot](QA_STATUS_SNAPSHOT_08.csv) · [Methodology delta](METHODS_DELTA_08.csv) · [Claim evidence delta](CLAIM_EVIDENCE_DELTA_08.csv) · [Source access delta](SOURCE_ACCESS_DELTA_08.csv).
 488/564 non-pending preliminary QA domains (86.5%); 76 pending. Eight ordered deltas now reconcile from the original 564-row baseline. Six QA integration tests and three PubMed exporter offline fixtures pass. No live PubMed export, independent reviewer decisions, final inclusion or LR v2.3 sign-off.
+
+
+## Pass 09 — targeted full-text and code audit
+[Pass 09 integration handoff](INTEGRATION_HANDOFF_09.md) · [Exit register](EXIT_REGISTER_09.md) · [QA delta](QA_DOMAIN_DELTA_09.csv) · [QA snapshot](QA_STATUS_SNAPSHOT_09.csv) · [Methodology delta](METHODS_DELTA_09.csv) · [Claim evidence delta](CLAIM_EVIDENCE_DELTA_09.csv) · [Source access delta](SOURCE_ACCESS_DELTA_09.csv).
+524/564 non-pending preliminary QA domains (92.9%); 40 pending. Thirty-six new domain judgments were reconciled from the original 564-row baseline using nine ordered deltas. Six reconciliation/failure-path tests and three PubMed exporter offline fixtures pass. LR016's default public training path reuses its test loader for checkpoint selection; LR042's two force datasets are independent cohorts with different acquisition rates; LR044 transition results remain abstract-level. No live PubMed export, independent reviewer decisions, final inclusion or LR v2.3 sign-off.
