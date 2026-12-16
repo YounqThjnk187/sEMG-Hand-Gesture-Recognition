@@ -50,3 +50,8 @@ The PubMed exporter default cutoff is refreshed to 2026-12-16. Offline fixtures 
 - N07: GVHD and safety/ethics approval pending. No human acquisition authorization.
 - N08: LR027 publication/license and LR026 version-family audit still open.
 No LR v2.3 phase transition or novelty sign-off.
+
+## Remaining 76-domain backlog (prioritization)
+By paper: LR044 11; LR016 9; LR020 9; LR017 8; LR030 8; LR002 6; LR011 5; LR009 5; LR001 5; LR042 5; LR019 3; LR013 1; LR018 1.
+By QA domain: QA11 uncertainty 10; QA05 leakage 9; QA04 split suitability 8; QA12 bounded conclusions 8; QA10 reproducibility 8; QA09 online/real-time evidence 8; QA06 model selection 6; QA08 generalization 6; QA07 metrics 5; QA02 acquisition 4; QA01 cohort 4.
+Next evidence pass should prioritize LR044 (gesture transitions), LR017 (inter-subject/inter-day transfer), LR002 (sensor placement), LR042 (force-conditioned dataset), then LR016 (STCNet code/data), LR020 (muscle-matched layout) and LR030 (systemic/operator errors). These are priorities for source extraction only; they do not change inclusion or novelty decisions.
