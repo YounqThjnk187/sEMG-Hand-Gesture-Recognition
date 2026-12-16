@@ -13,7 +13,7 @@ Status: IN PROGRESS; this is a scoped evidence update, not final inclusion or in
 
 ## QA integration
 41 updates; all 41 were previously Pending. New distribution: Yes 144, Partial 242, Unclear 53, No 17, Not applicable 32, Pending 76. Non-pending 488/564 = 86.5%. This is preliminary domain coverage, not a study-quality pass rate. All Reviewer A, Reviewer B and Consensus cells were preserved.
-Six-delta? No: the reconciliation chain now contains **eight** ordered deltas (base delta plus _02 through _08). Local reconciliation was run from the original 564-row CSV. Six integration/failure-path tests passed; original archive hash remained unchanged. The latest snapshot exactly matched the reconciled status map.
+The reconciliation chain now contains **eight** ordered deltas (base delta plus _02 through _08). Local reconciliation was run from the original 564-row CSV. Six integration/failure-path tests passed; original archive hash remained unchanged. The latest snapshot exactly matched the reconciled status map.
 
 ## Reproducibility
 ```bash
