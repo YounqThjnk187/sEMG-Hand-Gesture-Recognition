@@ -18,3 +18,7 @@ See [exit register](EXIT_REGISTER_03.md), [latest status snapshot](QA_STATUS_SNA
 
 ## Pass 07 — deeper evidence and formal search preparation
 [Current handoff](INTEGRATION_HANDOFF_07.md) · [QA snapshot](QA_STATUS_SNAPSHOT_07.csv) · [Version-family audit](VERSION_FAMILY_AUDIT_07.csv) · [PubMed exporter](pubmed_export.py). 447/564 non-pending preliminary domains; 117 pending. All seven deltas reconciled and six local QA tests passed. PubMed exporter tested with offline fixtures only; live database exports and independent review still pending.
+
+## Pass 08 — full-text evidence and QA reconciliation
+[Pass 08 integration handoff](INTEGRATION_HANDOFF_08.md) · [Exit register](EXIT_REGISTER_08.md) · [QA delta](QA_DOMAIN_DELTA_08.csv) · [QA snapshot](QA_STATUS_SNAPSHOT_08.csv) · [Methodology delta](METHODS_DELTA_08.csv) · [Claim evidence delta](CLAIM_EVIDENCE_DELTA_08.csv) · [Source access delta](SOURCE_ACCESS_DELTA_08.csv).
+488/564 non-pending preliminary QA domains (86.5%); 76 pending. Eight ordered deltas now reconcile from the original 564-row baseline. Six QA integration tests and three PubMed exporter offline fixtures pass. No live PubMed export, independent reviewer decisions, final inclusion or LR v2.3 sign-off.
