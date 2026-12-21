@@ -9,7 +9,7 @@ Mục tiêu: nhận dạng cử chỉ tay bằng 3 MyoWare 2.0, Arduino UNO R3 v
 | Workstream | Entry point | Status |
 |---|---|---|
 | Ozdemir 4CH | [W01–W06](research/Ozdemir/) | Research reference; review pending |
-| DS1 | [Workspace](research/DS1/) | Chờ thành viên phụ trách sync |
+| DS1 | [Workspace](research/DS1/) | Tổng hợp kết quả; chờ review evidence và license |
 | DS2 3CH | [Results](research/DS2/DS2_RESEARCH_RESULTS.md) | v1.0–v1.5 technical complete; review pending |
 | MyoWare | [Hardware](hardware/) | W07 bench-only; human acquisition NO-GO |
 | Management | [W07 tracker](project_management/sEMG_Project_Management_16Week_2Members_W07.xlsx) | Proposed plan |
@@ -27,7 +27,7 @@ Mục tiêu: nhận dạng cử chỉ tay bằng 3 MyoWare 2.0, Arduino UNO R3 v
 
 ## Research status
 
-DS2: 2,832 verified trials, 385 actual fits; nested BA 41.93% vs A00 39.87%, FWR 12.03% vs 6.52%. 6/7 guardrails; retain A00 as research reference. No production-ready claim. Ozdemir retains 4CH reference. DS1 results are not yet integrated. No independent confirmation or approved human MyoWare acquisition recorded.
+DS2: 2,832 verified trials, 385 actual fits; nested BA 41.93% vs A00 39.87%, FWR 12.03% vs 6.52%. 6/7 guardrails; retain A00 as research reference. No production-ready claim. Ozdemir retains 4CH reference. [DS1 aggregate results](research/DS1/DS1_RESEARCH_RESULTS.md) await review. No independent confirmation or approved human MyoWare acquisition recorded.
 
 ## Collaborate
 
