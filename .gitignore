@@ -31,4 +31,10 @@ private/
 *.npy
 *.npz
 kaggle.json
+# DS1 local datasets, participant recordings and held-out feature exports.
+research/DS1/dataset/
+research/DS1/csv_data/
+research/DS1/recordings/
+research/DS1/DS1_Research_Kit_v1.1/X_test.csv
+research/DS1/DS1_Research_Kit_v1.1/y_test.csv
 # ZIP remains tracked via Git LFS when explicitly approved.
