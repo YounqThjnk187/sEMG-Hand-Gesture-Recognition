@@ -1,6 +1,6 @@
 # sEMG Hand Gesture Recognition
 
-Graduation thesis • 2-member research team • [Đề cương báo cáo tiến độ cuối kỳ](docs/DE_CUONG_BAO_CAO_CUOI_KY.md)
+Graduation thesis • 2-member research team • [Đề cương báo cáo tiến độ cuối kỳ v2.1](docs/DE_CUONG_BAO_CAO_CUOI_KY_v2.1.md) · [Chương 1–3](docs/BAO_CAO_CUOI_KY_CHUONG_1_3.md) · [Chương 4–6](docs/BAO_CAO_CUOI_KY_CHUONG_4_6.md)
 
 Mục tiêu: nhận dạng cử chỉ tay bằng 3 MyoWare 2.0, Arduino UNO R3 và Raspberry Pi 4; đánh giá recognition, reliability và edge deployment. Public-dataset experiments không thay thế xác minh phần cứng hoặc nghiên cứu trên người.
 

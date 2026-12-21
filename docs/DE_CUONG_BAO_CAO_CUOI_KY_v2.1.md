@@ -1,5 +1,7 @@
 # Đề cương báo cáo tiến độ cuối kỳ — Nhận dạng cử chỉ bàn tay bằng sEMG
 
+**Bản nền v2.1 · 21/12/2026** · [Bản v2 giữ nguyên](DE_CUONG_BAO_CAO_CUOI_KY_v2.md). Chỉ chỉnh lý phạm vi kết quả, nguồn trích dẫn và điều kiện tái lập; không bổ sung thí nghiệm.
+
 **Tên đề xuất:** Từ khảo sát xử lý tín hiệu đến kiểm chứng khả năng nhận dạng cử chỉ tay ít kênh trên người dùng mới.
 
 **Phạm vi:** báo cáo tiến độ đồ án, không phải nghiệm thu hệ thống. Mốc bằng chứng mới nhất dùng trong đề cương: DS1 bước 0b, 20/12/2026. Các số sau đây trích từ kết quả nhóm đã lưu, không phải kết quả chạy lại. Phân biệt **đã thực hiện**, **diễn giải** và **đề xuất** trên cả báo cáo lẫn slide.
@@ -16,7 +18,7 @@
 
 **Đoạn tóm tắt gợi ý**
 
-Đồ án 1 đề xuất một quy trình xử lý sEMG ít kênh dựa trên tài liệu. Học kỳ này, nhóm kiểm tra các giả định của quy trình trên ba bộ dữ liệu công khai. Trên DS1, Random Forest đạt 91,8% accuracy khi chia theo lần lặp ở người đã biết, nhưng trung bình chỉ đạt 66,43% khi lần lượt giữ lại từng người để kiểm thử. Trên Ozdemir, một số kích hoạt sai kéo dài gần 30 giây dù đã làm mượt dự đoán. Trên DS2, phương án được chọn bằng kiểm định chéo lồng nhau giảm số đợt kích hoạt sai mỗi phút nhưng tăng tỷ lệ cửa sổ nghỉ bị nhận nhầm từ 6,52% lên 12,03%. Các kết quả này cho thấy cần đánh giá đồng thời khả năng nhận dạng, thời lượng lỗi và khả năng thích nghi với người dùng. Nhóm đã kiểm tra một số khâu suy luận trên Raspberry Pi 4; bước tiếp theo là xác minh hệ thu ba kênh và thiết kế phép thử khác phiên sau khi đáp ứng yêu cầu an toàn.
+Từ quy trình xử lý sEMG ít kênh đề xuất ở Đồ án 1, nhóm kiểm tra khả năng nhận dạng trên ba bộ dữ liệu công khai. Trên DS1, Random Forest nhận đúng 91,8% cửa sổ kiểm thử ở những người đã có dữ liệu huấn luyện. Khi lần lượt giữ lại từng người để kiểm thử, accuracy trung bình theo người là 66,43%. Hai kết quả khác cả cách chia lẫn cách tổng hợp. Trên Ozdemir, đánh giá ngoại tuyến W04 và W06 trên 39 người phát triển ghi nhận đợt dự đoán sai khi nghỉ kéo dài gần 30 giây dù đã hậu xử lý. Riêng bản ghi S40 ở W02, đợt sai dài nhất sau làm mượt là 18,58 giây. Trên DS2, quy trình chọn cấu hình lồng nhau giảm số đợt sai mỗi phút nhưng tăng tỷ lệ cửa sổ nghỉ bị nhận nhầm trung bình theo người từ 6,52% lên 12,03%. Nhóm đã phát lại dữ liệu và đo thời gian tính toán trên Raspberry Pi 4, chưa kiểm chứng toàn bộ hệ thu trực tiếp. Bước tiếp theo là xác minh phần cứng và thiết kế thử nghiệm khác phiên sau khi đáp ứng yêu cầu an toàn.
 
 ## Chương 1. Bài toán và phần kế thừa Đồ án 1 (2–3 trang)
 
@@ -60,7 +62,17 @@ Nguồn gốc: [thuyết minh Đồ án 1, 15 trang](23521498_DuongQuocThinh_235
 Vẽ sơ đồ từ [kiểm kê v2.0](../paper/literature/LR_v2.0/EVIDENCE_AUDIT.md) → [đối chiếu nguồn v2.1](../paper/literature/LR_v2.1/EVIDENCE_UPDATE.md) → [ma trận truy vấn Pass12](../paper/literature/LR_v2.2/SEARCH_QUERY_MATRIX_12.md) → [khôi phục nguồn Pass13](../paper/literature/LR_v2.2/PASS13_HANDOFF.md) → [truy vết Pass14](../paper/literature/LR_v2.2/PASS14_HANDOFF.md).
 
 - Phân biệt truy vấn dự kiến trên PubMed, IEEE Xplore, Scopus, Web of Science với kết quả xuất thực tế. Pass14: năm nhóm kiểm thử ngoại tuyến đạt; lần truy cập trực tiếp không thu được dữ liệu. Sáu ứng viên CT09–CT14 chưa phải sáu bài được chọn.
-- LR v2.2 còn mở. Không dùng 47 hồ sơ ban đầu làm số bài cuối. Chưa báo cáo lưu đồ PRISMA hoàn chỉnh khi thiếu bản xuất, khử trùng, hai người sàng lọc độc lập và đồng thuận.
+
+**Trạng thái LR v2.2 — chưa hoàn tất.** Phân biệt quy mô [bảng tổng hợp ban đầu](../paper/literature/LR_v2.2/README.md) với [tiến độ đến Pass14, 16/12/2026](../paper/literature/LR_v2.2/EXIT_REGISTER_14.md).
+
+| Hạng mục | Cách báo cáo |
+|---|---|
+| Hồ sơ ứng viên | 47 hồ sơ trong bảng gốc, không cộng cơ học các ứng viên truy vết |
+| Luận điểm | 49 dòng trong bảng gốc; một hồ sơ có thể đóng góp nhiều luận điểm |
+| Đánh giá chất lượng sơ bộ | 564 dòng theo tiêu chí: 150 Yes, 278 Partial, 70 Unclear, 29 No, 37 Not applicable |
+| Bài đã chốt đưa vào tổng quan | 0; chưa quyết định cuối cùng, không có nghĩa đã loại hết |
+| Hai người rà soát và đồng thuận | Chưa hoàn tất; đánh giá sơ bộ không thay cho hai lượt độc lập |
+| Tìm kiếm chính thức | Chưa có bộ bản xuất đầy đủ và kết quả loại trùng; chưa lập lưu đồ PRISMA cuối cùng |
 
 ### 2.3. So sánh theo thiết kế thay vì xếp hạng accuracy
 
@@ -68,7 +80,7 @@ Vẽ sơ đồ từ [kiểm kê v2.0](../paper/literature/LR_v2.0/EVIDENCE_AUDIT
 
 | Hồ sơ | Chi tiết cần trình bày | Liên hệ |
 |---|---|---|
-| [LR034](https://doi.org/10.3389/fresc.2026.1864998) | 3 MyoWare, 13 người, 3 phiên; accuracy trên lệnh được chấp nhận tăng 80,2→95,0%, nhưng từ chối 18,4%, trễ trung vị 0,60→1,95 s | Báo cáo cả độ bao phủ và thời gian chờ; dùng ba kênh tự nó không mới |
+| LR034 — [Shinde và cộng sự (2026), Bảng 9, tr. 13](https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2026.1864998/pdf#page=13) | 3 MyoWare, 13 người, 3 phiên. RF không từ chối: accuracy 80,2%. Khi thêm cơ chế lọc lệnh và bỏ phiếu theo thời gian: đúng 95,0% **trên các lệnh được chấp nhận**, từ chối 18,4% cửa sổ; trễ trung vị tăng từ 0,60 lên 1,95 s | Hai tỷ lệ đúng có mẫu số khác nhau. Báo cáo đồng thời độ chính xác có điều kiện, tỷ lệ từ chối và độ trễ |
 | [LR007](https://doi.org/10.1007/s11517-026-03704-y) | Khi từ chối dự đoán, kết quả phụ thuộc tỷ lệ được giữ và lớp Rest | Tách kết quả toàn bộ, lệnh đã phát và lớp Active |
 | [LR033](https://doi.org/10.3389/fnbot.2017.00051) và [LR037](https://doi.org/10.3390/s21165677) | Lỗi nghỉ/chuyển động, khác biệt bài toán offline và online | Đo khi chuyển trạng thái thay vì chỉ cửa sổ ổn định |
 
@@ -119,10 +131,28 @@ CV 5 phần theo người trên S01–S39: BA của LDA 74,79%, SVM-RBF 75,35%, 
 
 ### 4.2. W02–W03 — Hai giả định bị thử thách
 
-- **Hình 2:** dựng lại [đoạn S40](../research/Ozdemir/weekly_report_02/) khoảng 375,22–393,88 s với cue, xác suất Close, nhãn thô và sau xử lý. Trên S40, v9 giảm 836 xuống 54 đợt sai nhưng đợt dài nhất chỉ giảm 18,66→18,58 s. Accuracy tăng 67,69→80,09% trong khi BA giảm 86,62→73,95%; recall Open giảm 87,61→31,81%.
+**Hình 2 (đề xuất):** dựng lại đoạn 375,22–393,88 s của S40 với cue, xác suất Close, nhãn thô và sau xử lý. Đây là một ví dụ False Close, không phải toàn bộ khoảng dùng để tính bảng dưới.
+
+*Nguồn hình và bảng: OZ-W02, [nhật ký phân tích S40](../research/Ozdemir/weekly_report_02/RESULTS_LOG.md). Đánh giá ngoại tuyến trên bản ghi, không phải số lần thiết bị vật lý phát lệnh.*
+
+Trên các cửa sổ ổn định của cả năm lớp, hậu xử lý v9 nâng accuracy từ 67,69% lên 80,09% nhưng BA giảm từ 86,62% xuống 73,95%; recall Open giảm từ 87,61% xuống 31,81%. Như vậy, tỷ lệ đúng chung tăng trong khi khả năng nhận ra các lớp một cách cân bằng giảm.
+
+| Chỉ tính vùng Rest ổn định của S40 | Dự đoán thô | Sau v9 |
+|---|---:|---:|
+| Cửa sổ sai / 15.656 cửa sổ nghỉ | 6.709 | 2.123 |
+| FWR (%) | 42,85 | 13,56 |
+| Số đợt sai liên tiếp | 836 | 54 |
+| FER/phút nghỉ | 160,19 | 10,35 |
+| Thời lượng trung bình mỗi đợt (ms) | 160,50 | 786,30 |
+| Đợt dài nhất (s) | 18,66 | 18,58 |
+
+Thời gian nghỉ được chấm là 15.656 × 20 ms = 313,12 s. Ngắt đợt khi có khoảng trống trong vùng chấm hoặc bước dự đoán không liên tục. Tổng thời gian sai giảm từ 134,18 xuống 42,46 s, nhưng đợt dài nhất gần như không đổi. Trung bình có thể tăng vì nhiều đợt ngắn biến mất, không nhất thiết vì từng đợt bị kéo dài. Đối chiếu với DS2 ở mục 6.4: số đợt cũng giảm nhưng tổng thời gian sai lại tăng.
+
 - **Bảng 4:** [tăng giới hạn cửa sổ huấn luyện](../research/Ozdemir/weekly_report_03/) mỗi lớp/người từ 45, 100, 250 đến 500 cho BA tương ứng 74,78; 74,97; 75,02; 75,12%. Tăng giới hạn hơn 11 lần chỉ thêm 0,34 pp. Không suy ra dùng toàn bộ dữ liệu chắc chắn vô ích.
 
 ### 4.3. W04–W05 — Làm mượt và tách Rest/Active
+
+**Phạm vi của Bảng 5 và bảng W06 ở mục 4.4:** cả hai đánh giá ngoại tuyến trên tập phát triển S01–S39, không gồm S40. W04 dùng dự đoán ngoài fold để khảo sát hậu xử lý; W06 thay đổi vùng chấm sau hiệu chuẩn và dùng kiểm định chéo lồng nhau. Thời lượng dài nhất là cực đại trên toàn tập tương ứng, không phải trung bình theo người. Không so sánh trực tiếp với W02 trên riêng S40 vì khác phạm vi đánh giá và cách chọn cấu hình.
 
 **Bảng 5. Kết quả W04, giới hạn 45, cùng quy tắc chọn cửa sổ**
 
@@ -155,7 +185,10 @@ Loại 6 lần lặp xung đột nhãn, còn 1.994. Tách DC, notch 50 Hz, Butte
 
 ### 5.2. Bảng 6 — Đổi cách chia làm thay đổi câu trả lời
 
-Chia trial 80/20 kiểm tra lần lặp mới ở người đã biết. LOSO huấn luyện trên 19 người, kiểm thử người còn lại, lặp 20 lần. Bảng dùng cửa sổ trước bỏ phiếu, trung bình và độ lệch chuẩn theo người cho LOSO. Nguồn: [trial](../research/DS1/artifacts/emg_pipeline/train_report.json) và [LOSO](../research/DS1/artifacts/emg_pipeline/loso/loso_summary.csv).
+Các chỉ số đều tính trước bỏ phiếu, nhưng đơn vị tổng hợp khác nhau:
+
+- **[Chia theo trial 80/20](../research/DS1/artifacts/emg_pipeline/train_report.json):** 1.595 trial huấn luyện và 399 trial kiểm thử. Cùng người có mặt ở cả hai tập, không trùng trial. Accuracy = số cửa sổ đúng / 32.319 cửa sổ kiểm thử.
+- **[LOSO](../research/DS1/artifacts/emg_pipeline/loso/loso_summary.csv):** mỗi lượt huấn luyện trên 19 người, kiểm thử người còn lại. Tính chỉ số riêng từng người rồi lấy trung bình của 20 người với trọng số bằng nhau. Dấu ± biểu thị độ lệch chuẩn giữa người.
 
 | Mô hình | Trial accuracy (%) | LOSO accuracy (%) | LOSO Macro-F1 (%) |
 |---|---:|---:|---:|
@@ -165,18 +198,22 @@ Chia trial 80/20 kiểm tra lần lặp mới ở người đã biết. LOSO hu�
 | MLP | 89,6 | 64,85 ± 12,40 | 61,55 |
 | SVM | 89,9 | 63,69 ± 11,91 | 60,67 |
 
-RF có trung bình LOSO cao nhất nhưng [kiểm định Wilcoxon ghép cặp](../research/DS1/artifacts/emg_pipeline/loso/loso_paired_tests.csv) không có cặp nào đạt p<0,05. Không kết luận các mô hình tương đương. Chênh lệch khoảng 25,4 pp của RF mô tả hai bài toán đánh giá khác nhau, không phải mức suy giảm theo thời gian.
+**Chú thích Bảng 6:** chênh lệch khoảng 25,4 pp của RF không phải mức giảm đo trên cùng tập kiểm thử hoặc cùng cách tổng hợp. Không dùng con số này để dự báo mức giảm cho một người mới cụ thể.
+
+RF có trung bình LOSO cao nhất nhưng [kiểm định Wilcoxon ghép cặp](../research/DS1/artifacts/emg_pipeline/loso/loso_paired_tests.csv) không có cặp nào đạt p<0,05. Không kết luận các mô hình tương đương.
 
 ### 5.3. Người nào và lớp nào gặp khó khăn?
 
-- **Hình 3:** [bản đồ nhiệt người × mô hình](../research/DS1/emg_pipeline/reports/figures/fig_b2_subject_model_heatmap.png). Theo phân rã của nhóm, yếu tố người chiếm 85,5% phương sai, mô hình 1,2%, phần dư 13,3%. Không ngoại suy tỷ lệ này ra quần thể.
+- **Hình 3:** [bản đồ nhiệt người × mô hình](../research/DS1/emg_pipeline/reports/figures/fig_b2_subject_model_heatmap.png). Trong phép phân rã phương sai accuracy của 20 người và 5 mô hình ở bước 0, thành phần theo người chiếm 85,5%, theo mô hình 1,2%, phần dư 13,3%. Đây là mô tả phụ thuộc dữ liệu và cách phân rã, không phải quan hệ nhân quả hay tỷ lệ phổ quát.
 - **Hình 4:** [ma trận nhầm lẫn LOSO](../research/DS1/emg_pipeline/reports/figures/fig_e_loso_confusions.png). Có 9/20 người bị “sụp lớp”: ít nhất một lớp có recall dưới 0,10 ở ít nhất 3/5 mô hình. Phân tích hướng Fist → Middle+ring; không suy nguyên nhân sinh lý chỉ từ nhầm lẫn.
 
 ### 5.4. Bước 0b đã chạy, không còn là kế hoạch
 
-Ngày 20/12: chọn 4 người để dành cho các bước sau theo độ khó đã quan sát ở bước 0. Vì đã xem kết quả LOSO, đây không phải tập độc lập hoàn toàn. Trên 16 người phát triển, so sánh thang hiệu chuẩn chung với oracle có dùng thông tin người kiểm thử.
+Ngày 20/12, nhóm [khóa S8, S16, S17 và S19](../research/DS1/emg_pipeline/reports/lockbox.json) trước các thí nghiệm bước 0b. Bốn người được chọn theo độ khó đã quan sát trong LOSO bước 0 trên cả 20 người. Việc khóa chỉ hạn chế sử dụng họ trong các thử nghiệm tiếp theo, **không tạo ra tập kiểm chứng độc lập chưa từng được xem**. Trên 16 người phát triển, nhóm so sánh thang hiệu chuẩn chung với oracle có dùng thông tin người kiểm thử.
 
 Theo [bảng đối chiếu](../research/DS1/artifacts/emg_pipeline/step0b/compare/oracle_vs_global_summary.csv), trung bình accuracy của LDA/MLP/SVM tăng 63,21→66,26% (+3,05 pp); 10/16 cải thiện, p=0,193. Mức tăng nằm giữa hai ngưỡng 3,0 và 3,5 pp. **Chưa kết luận đạt G0.** Không dùng oracle để quảng bá hiệu năng thực tế. [Nhật ký chạy](../research/DS1/emg_pipeline/reports/experiments.csv) ghi có thay đổi mã chưa commit tại thời điểm chạy.
+
+**Điều kiện dùng làm kết quả cuối:** tái lập bước 0b từ một commit chứa đầy đủ thay đổi, với cây làm việc sạch, cùng dữ liệu, phân chia và seed; đối chiếu kết quả từng người với E0b-02 và E0b-03. Trước khi hoàn tất, chỉ báo cáo đây là kết quả chẩn đoán sơ bộ.
 
 **Đề xuất:** thống nhất tiêu chí trước khi thử tiếp; ưu tiên kiểm tra lọc theo nguồn và hiệu chuẩn ngắn thực hiện được. Các bước tinh chỉnh, tăng cường dữ liệu và đánh giá cuối trong lộ trình chưa được tính là hoàn thành.
 
@@ -204,7 +241,9 @@ Giải thích vì sao giảm bỏ sót Active lại làm tăng nhầm Rest. Cử
 
 ### 6.3. v1.5 — Thử quy trình chọn cấu hình
 
-[Hồ sơ v1.5](../research/DS2/v1.5/): 5 vòng ngoài × 3 phần trong, 90 ứng viên mỗi vòng ngoài; 68/450 bản tổng hợp vòng trong thỏa điều kiện. Chọn theo Macro-F1, BA, FWR, FER rồi mã ứng viên. Phân biệt **385 lượt fit thực** (100 + 170 + 115) với số cấu hình đánh giá. Đây là nested CV sau khám phá, không phải xác nhận trên nguồn mới.
+[Hồ sơ v1.5](../research/DS2/v1.5/): tại mỗi vòng ngoài, nhóm tổng hợp kết quả của 3 phần kiểm định bên trong cho từng ứng viên. Với 90 ứng viên × 5 vòng ngoài, `metrics/inner_candidates.csv` trong ZIP SUMMARY có 450 cặp `(candidate, outer_fold)` khác nhau. **68/450 cặp đạt cả 7 tiêu chí vòng trong** (`all_pass=True`), tương ứng 22 cấu hình khác nhau. Một cấu hình có thể đạt ở nhiều vòng ngoài. Đây không phải tỷ lệ đạt trên tập kiểm thử ngoài.
+
+Chọn theo Macro-F1, BA, FWR, FER rồi mã ứng viên. Phân biệt **385 lượt fit thực** (100 + 170 + 115) với số cấu hình đánh giá. Đây là nested CV sau khám phá, không phải xác nhận trên nguồn mới.
 
 **Bảng 8. Kết quả vòng ngoài** — trung bình theo người cho các tỷ lệ và FER; cực đại quan sát cho thời lượng. Tách tỷ lệ Active→Rest gộp dùng kiểm tra tiêu chí khỏi trung bình theo người.
 
@@ -218,11 +257,19 @@ Giải thích vì sao giảm bỏ sót Active lại làm tăng nhầm Rest. Cử
 | FER/phút | 31,02 | 21,45 |
 | Đợt sai dài nhất (s) | 1,72 | 1,72 |
 
-**Quyết định:** đạt 6/7 tiêu chí. FWR 12,0347% vượt giới hạn 11,5154% đúng 0,5193 pp. Không nới ngưỡng sau khi xem kết quả. Giữ A00 (RMS cố định, LDA prior thực nghiệm, chọn xác suất lớn nhất, không hậu xử lý) làm tham chiếu.
+**Chú thích Bảng 8:** FWR 6,52% và 12,03% là trung bình của 20 tỷ lệ riêng từng người, mỗi người có trọng số bằng nhau. FER cũng tính riêng số đợt trên mỗi phút Rest đủ điều kiện của từng người rồi mới lấy trung bình. Không dùng số đếm gộp ở mục 6.4 để tái tạo hai dòng này.
+
+**Quyết định:** quy trình chọn lồng nhau đạt 6/7 tiêu chí trên DS2 đã dùng để khám phá, không xác nhận một mô hình tốt nhất. FWR 12,0347% vượt giới hạn 11,5154% đúng 0,5193 pp. Không nới ngưỡng sau khi xem kết quả. Giữ A00 (RMS cố định, LDA prior thực nghiệm, chọn xác suất lớn nhất, không hậu xử lý) làm tham chiếu.
 
 ### 6.4. Hình 7 — Ít đợt hơn nhưng mỗi đợt dài hơn
 
-Vẽ ba cặp cột riêng đơn vị từ số gộp: số đợt 3.333→2.449; số cửa sổ sai 22.512→39.433; thời lượng trung bình 135→322 ms. BA tăng ở 19/20 người nhưng FWR tăng ở cả 20. Không loại người có FWR cao sau khi xem kết quả.
+Vẽ ba cặp cột riêng đơn vị trên **vùng nghỉ đủ điều kiện của DS2**, đếm đợt riêng trong từng trial rồi cộng trên toàn bộ người. Từ A00 sang phương án chọn lồng nhau: số đợt 3.333→2.449; số cửa sổ sai 22.512→39.433; thời lượng trung bình mỗi đợt = số cửa sổ sai × 20 ms / số đợt, tương ứng 135→322 ms.
+
+*Nguồn Hình 7: DS2-v1.5, [phân tích lỗi gộp](../research/DS2/DS2_RESEARCH_RESULTS.md). Không gộp với OZ-W02 vì khác bản ghi, ranh giới trial và vùng nghỉ được chấm.*
+
+**Minh họa sự khác biệt về trọng số:** chia hai số đếm cho 391.212 cửa sổ Rest cho FWR gộp lần lượt 5,75% và 10,08%. Đây là phép tính bổ sung từ số đếm, trong đó người có nhiều cửa sổ nghỉ có trọng số lớn hơn. Không dùng tỷ lệ gộp để xét ngưỡng FWR ở Bảng 8.
+
+Khi xét từng người, BA tăng ở 19/20 người nhưng FWR tăng ở cả 20. Không loại người có FWR cao sau khi xem kết quả.
 
 98,98% cửa sổ sai của phương án mới nằm ở đoạn nghỉ sau Active. Có 49 thay vì 2 trial chạm trần 1,72 s (86 bước × 20 ms). Cực đại không đổi vì khoảng quan sát bị giới hạn; chưa biết nếu tiếp tục ghi thì lỗi kéo dài bao lâu. Đây là lý do đề xuất đoạn nghỉ dài.
 
@@ -245,12 +292,13 @@ CH123 đạt BA/Macro-F1 39,87/37,38%; CH12 đạt 37,90/34,60%. Khoảng ước
 
 ## Chương 8. Raspberry Pi và hệ MyoWare dự kiến (3 trang)
 
-### 8.1. Bảng 10 — Phạm vi benchmark đã có
+### 8.1. Bảng 10 — Ba tầng bằng chứng triển khai
 
 | Thử nghiệm | Kết quả đã lưu | Không chứng minh |
 |---|---|---|
-| [Ozdemir W01](../research/Ozdemir/weekly_report_01/) trên Pi 4 | 31.996 quyết định, khớp nhãn thô và sau làm mượt 100%; p95 đặc trưng 0,3463 ms, phân loại 0,0767 ms | Không phải accuracy 100%; đầu vào đã tiền xử lý; không cộng hai p95 |
-| [DS1 trên Pi](../research/DS1/artifacts/emg_pipeline/Pi_deployment_result.txt) | SVM fit toàn bộ, khoảng 10,25 MB; `predict()` trung bình 7,542 ms, p99 7,881 ms trên vector đặc trưng ngẫu nhiên | Chưa đo hệ thu, lọc, tính đặc trưng và giao diện cùng lúc |
+| 1. Phát lại ngoại tuyến — [Ozdemir W01](../research/Ozdemir/weekly_report_01/) | Pi 4 xử lý dữ liệu đã tiền xử lý; 31.996 quyết định, nhãn thô và sau làm mượt khớp bản tham chiếu 100% | Độ khớp giữa hai lần chạy không phải accuracy nhận dạng |
+| 2. Đo thời gian tính toán — Ozdemir W01 và [DS1 trên Pi](../research/DS1/artifacts/emg_pipeline/Pi_deployment_result.txt) | Ozdemir: p95 đặc trưng 0,3463 ms, phân loại 0,0767 ms. DS1: SVM fit toàn bộ khoảng 10,25 MB; `predict()` trung bình 7,542 ms, p99 7,881 ms trên vector đặc trưng ngẫu nhiên | Không cộng các p95 để suy ra trễ đầu cuối; hai nguồn dùng đầu vào khác nhau |
+| 3. Thu trực tiếp — MyoWare → Arduino → Pi → quyết định | Chưa có phép đo đầy đủ trên toàn chuỗi | Chưa xác nhận hoạt động thời gian thực; thu trên người vẫn NO-GO |
 
 Giải thích hai bản SVM: bản đánh giá có dữ liệu giữ lại; bản fit toàn bộ không có test riêng. Với bản đánh giá, `predict()` trên PC/Pi đạt 89,8388%, còn chọn cực đại `predict_proba` trên PC đạt 89,9409%; khác 149/32.319 cửa sổ. Không quy sai khác quy tắc quyết định cho phần cứng.
 
@@ -264,7 +312,7 @@ Vẽ nét đứt cho khâu chưa xác minh: 3 MyoWare 2.0 → shield/Arduino UNO
 2. **Trước pilot:** người có chuyên môn kiểm tra an toàn toàn hệ thống; hoàn tất yêu cầu đạo đức, đồng thuận, quyền rút lui và lưu trữ riêng. Hiện **NO-GO** cho thu trên người. Xem [giao thức dự thảo](EXPERIMENT_PROTOCOL.md).
 3. **Nếu được duyệt:** dùng pilot để chốt vị trí, nhãn, lịch nghỉ, tiêu chí loại, chia phiên và ngưỡng trước nghiên cứu chính. Đo trễ theo timestamp từ thu đến xuất quyết định, báo p50/p95/p99, CPU/RAM và mẫu mất. Không dùng pilot làm test cuối.
 
-## Chương 9. Tiến độ và đóng góp hai thành viên (2–3 trang)
+## Chương 9. Tiến độ và đóng góp hai thành viên (1–2 trang)
 
 Nguồn: [workbook 16 tuần, 23 sheet](../project_management/sEMG_Project_Management_16Week_2Members.xlsx). Trích `START_HERE`, `MASTER_BACKLOG`, `WEEKLY_PLAN`, `W07_EVIDENCE`, `W07_ACTION_PLAN`, `MILESTONES_GATES`. Không coi tuần kế hoạch là ngày hoàn thành thực tế.
 
@@ -276,7 +324,7 @@ Nguồn: [workbook 16 tuần, 23 sheet](../project_management/sEMG_Project_Manag
 
 ### 9.2. Bảng 11 — Quản lý công việc và phân công viết đề xuất
 
-Ảnh chụp W07: 8/72 việc Done có bằng chứng (11,11%), 1 đang làm, 4 chờ review, 25 quá hạn theo tuần ghi nhận. Đây là phần trăm đầu việc được cập nhật, **không phải phần trăm hoàn thành đồ án**. Đối soát lại DS1, W06 và LR trước khi chụp dashboard.
+W07 ghi nhận 8/72 việc Done có bằng chứng (11,11%). Đây là tỷ lệ đầu việc được đánh dấu Done, **không phải phần trăm hoàn thành đồ án**. Đối soát DS1, W06 và LR trước khi đưa bảng chi tiết vào Phụ lục E.
 
 | Vai trò kế hoạch | Giờ kế hoạch 16 tuần | Phân công soạn và kiểm tra đề xuất |
 |---|---:|---|
@@ -284,7 +332,7 @@ Nguồn: [workbook 16 tuần, 23 sheet](../project_management/sEMG_Project_Manag
 | B – Research & ML | 157 | DS1, bảng giao thức và phân tích mô hình; kiểm tra cách diễn giải benchmark |
 | Cả hai | Không suy từ kế hoạch | Đối chiếu Ozdemir/DS2 với log, sàng lọc tài liệu độc lập, viết thảo luận và tập phản biện |
 
-Thành viên B phụ trách nguồn DS1 theo bàn giao của nhóm. Chỉ gán tên A/B sau khi xác nhận. Giờ thực tế chưa có, không báo 0 giờ hay chia tỷ lệ đóng góp giả định. Phân biệt tải W07 ban đầu 13/9,75 giờ với phương án điều chỉnh 11 giờ mỗi người.
+Thành viên B phụ trách nguồn DS1 theo bàn giao. Chỉ gán tên A/B sau khi xác nhận; không suy giờ thực tế hay tỷ lệ đóng góp từ kế hoạch.
 
 ### 9.3. Rủi ro và nguồn lực
 
@@ -310,6 +358,22 @@ Tồn kho khai báo 30 điện cực. Kịch bản dự toán 12 người × 2 p
 - **Phụ lục D:** log Pi, quy tắc `predict`/xác suất, sơ đồ điểm đo trễ, checklist thử bàn. Đánh dấu mục chưa đo thay vì điền số dự kiến.
 - **Phụ lục E:** Gantt, ma trận người thực hiện/người kiểm tra, minh chứng và trạng thái duyệt. **Phụ lục F:** ma trận tìm kiếm, tiêu chí chọn bài, các bất đồng chưa xử lý.
 
+### Phụ lục G — Tra cứu nguồn khi chuyển sang Word hoặc PDF
+
+Trong bản nộp, dùng số tài liệu tham khảo cho bài báo và mã nguồn nội bộ dưới hình/bảng. Giữ liên kết tương đối để biên tập trong repo, nhưng chép các liên kết cố định dưới đây vào phụ lục khi xuất bản. Commit lưu hồ sơ không nhất thiết là phiên bản mã đã chạy.
+
+| Mã | Vị trí sử dụng | Bằng chứng cố định |
+|---|---|---|
+| LR-14 | Mục 2.2 | [Trạng thái rà soát ngày 16/12](https://github.com/YounqThjnk187/sEMG-Hand-Gesture-Recognition/blob/2a1d417625f786243bba29df416e7493e35ab392/paper/literature/LR_v2.2/EXIT_REGISTER_14.md) |
+| OZ-W02 | Hình 2, mục 4.2 | [Nhật ký W02, S40](https://github.com/YounqThjnk187/sEMG-Hand-Gesture-Recognition/blob/2a1d417625f786243bba29df416e7493e35ab392/research/Ozdemir/weekly_report_02/RESULTS_LOG.md#L128-L139) |
+| DS1-0 | Bảng 6, Hình 3–4 | [Bảng đối chiếu luận điểm và nguồn](https://github.com/YounqThjnk187/sEMG-Hand-Gesture-Recognition/blob/2a1d417625f786243bba29df416e7493e35ab392/research/DS1/emg_pipeline/reports/CLAIMS_TO_SOURCES.csv) |
+| DS1-0b | Mục 5.4 | [Nhật ký E0b-02 và E0b-03](https://github.com/YounqThjnk187/sEMG-Hand-Gesture-Recognition/blob/2a1d417625f786243bba29df416e7493e35ab392/research/DS1/emg_pipeline/reports/experiments.csv), 20/12/2026, mã cơ sở `1206e17` kèm thay đổi chưa commit |
+| DS2-v1.5 | Bảng 8, Hình 7 | [Run DS2_3CH_v1_5_20261203T061755651917Z](https://github.com/YounqThjnk187/sEMG-Hand-Gesture-Recognition/tree/2a1d417625f786243bba29df416e7493e35ab392/research/DS2/v1.5), 03/12/2026, `metrics/per_subject.csv` trong ZIP SUMMARY |
+
+SHA-256 của ZIP SUMMARY DS2-v1.5 trên máy khi biên tập: `65c80fb50d46a0270a3ef06905c900a869d256abf8a4b29934fa2435902d4188`. Đây là mã của tệp ZIP, không phải mã Git LFS pointer hay mã của CSV bên trong.
+
+**Mẫu chú thích:** “Hình 7. Số đợt, số cửa sổ và thời lượng kích hoạt sai trên vùng nghỉ DS2. Nguồn: nhóm dựng lại từ DS2-v1.5, thống kê gộp theo trial, bước 20 ms.” Chỉ dùng chú thích này sau khi dựng hình; ghi rõ nếu hình chỉ minh họa thiết kế.
+
 ## Gợi ý rút thành 12 slide trong 12 phút
 
 | Slide | Thời gian | Thông điệp và hình nên dùng |
@@ -318,11 +382,11 @@ Tồn kho khai báo 30 điện cực. Kịch bản dự toán 12 người × 2 p
 | 2 | 0:50 | Đồ án 1 đề xuất gì, kỳ này kiểm tra gì — Bảng 1 |
 | 3 | 0:50 | LR034: nhận đúng trên phần được chấp nhận khác với nhận đúng toàn bộ |
 | 4 | 1:00 | Ba nguồn, ba câu hỏi; minh họa chia theo người |
-| 5 | 1:10 | Ozdemir: 836→54 đợt nhưng lỗi dài nhất vẫn hơn 18 s trên S40 |
+| 5 | 1:10 | S40 ngoại tuyến: 836→54 đợt sai khi nghỉ nhưng đợt dài nhất vẫn hơn 18 s |
 | 6 | 1:15 | DS1: RF 91,8% và 66,43% trả lời hai câu hỏi khác nhau |
 | 7 | 0:55 | DS1 bước 0b: vì sao hiệu chuẩn không sửa được mọi ca sụp lớp |
 | 8 | 1:00 | DS2: sơ đồ chọn 2.832 trial và tác động của prior |
-| 9 | 1:25 | DS2: Hình 7, giải thích vì sao 6/7 chưa đủ thay A00 |
+| 9 | 1:25 | DS2: phân biệt số đợt gộp với FWR trung bình theo người; vì sao 6/7 chưa đủ thay A00 |
 | 10 | 1:10 | Pi đã đo gì; sơ đồ MyoWare phân biệt phần đã đo và dự kiến |
 | 11 | 1:00 | Dòng thời gian hai thành viên, sản phẩm và điểm nghẽn |
 | 12 | 0:55 | Hướng khác phiên, phương án dự phòng và nội dung xin duyệt |
