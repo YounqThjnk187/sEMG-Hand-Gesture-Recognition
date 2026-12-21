@@ -165,7 +165,9 @@ Mỗi kết quả quan trọng cần có người thực hiện và người ki�
 
 ### 9.4. Tiến độ theo kế hoạch 16 tuần và điều kiện nghiệm thu
 
-Nhóm sử dụng sổ quản lý 16 tuần gồm 23 trang tính và 72 đầu việc [19]. Tại mốc W07, `START_HERE` ghi nhận 8 việc hoàn thành có bằng chứng, 1 việc đang thực hiện và 25 việc quá hạn theo tuần ghi nhận. Quá hạn là chỉ báo lịch trình, không phải nhóm trạng thái để cộng vào tổng số việc. **8/72 = 11,11% là tỷ lệ đầu việc được đánh dấu hoàn thành, không phải tỷ lệ hoàn thành đồ án.** Cần đối chiếu các kết quả W06, DS1 bước 0b và LR Pass14 với tiêu chí nghiệm thu từng việc trước khi cập nhật.
+Nhóm sử dụng sổ quản lý 16 tuần gồm 23 trang tính và 72 đầu việc [19]. Sau đối soát ngày 21/12/2026, tại mốc kế hoạch W07 có 8 việc hoàn thành có bằng chứng, 5 việc chờ rà soát, 2 việc đang thực hiện và 57 việc chưa bắt đầu. Có 25 việc quá hạn theo tuần ghi nhận. Quá hạn là chỉ báo lịch trình, không phải nhóm trạng thái để cộng vào tổng số việc. **8/72 = 11,11% là tỷ lệ đầu việc được đánh dấu hoàn thành, không phải tỷ lệ hoàn thành đồ án.**
+
+Chiến lược tìm kiếm tài liệu (WP01-02) đã chuyển sang chờ rà soát; kiểm tra DOI (WP01-03) đang thực hiện. Nhật ký đã bổ sung kết quả Ozdemir W06, DS1 và bản thảo báo cáo tiến độ. Các sản phẩm này không thay thế yêu cầu nghiệm thu dữ liệu tự thu, luận văn hay bài báo. Trở ngại khi xuất dữ liệu PubMed được ghi riêng trong nhật ký W07, không phải một đầu việc bị chặn trong bảng nhiệm vụ chính.
 
 Tổng thời gian dự kiến là 143,5 giờ cho vai trò A và 157 giờ cho vai trò B. Đây không phải giờ thực tế. Bản kế hoạch 12 tuần đã được lưu trữ và không dùng để báo cáo trạng thái hiện hành.
 
