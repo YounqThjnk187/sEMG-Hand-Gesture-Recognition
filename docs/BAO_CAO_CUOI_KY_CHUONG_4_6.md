@@ -1,5 +1,3 @@
-# Nhận dạng cử chỉ bàn tay bằng tín hiệu điện cơ bề mặt
-
 **Báo cáo tiến độ cuối kỳ · Bản khóa nội dung Chương 4–6 sau hiệu chỉnh · 21/12/2026**
 
 [Chương 1–3: phương pháp và định nghĩa chỉ số](BAO_CAO_CUOI_KY_CHUONG_1_3.md) · [Đề cương nền v2.1](DE_CUONG_BAO_CAO_CUOI_KY_v2.1.md)
@@ -282,18 +280,8 @@ Sau một động tác, 39.032 trong 197.542 cửa sổ nghỉ bị nhận nhầ
 
 ### 6.5. Đóng góp của số kênh và quyết định giữ mốc
 
-Trong phép so sánh tập con kênh trên cùng giao thức, ba kênh CH123 đạt BA 39,87% và Macro-F1 37,38%. Với CH12, hai giá trị tương ứng là 37,90% và 34,60%. Ước lượng trung bình nghiêng về ba kênh, nhưng khoảng ước lượng mô tả ghép cặp của chênh lệch BA giữa CH12 và CH123 chứa 0 [8, 17]. Kết quả chưa đủ để khẳng định ưu thế của ba kênh, cũng chưa chứng minh hai kênh tương đương.
+Trong phép so sánh tập con kênh trên cùng giao thức, ba kênh CH123 đạt BA 39,87% và Macro-F1 37,38%. Với CH12, hai giá trị tương ứng là 37,90% và 34,60%. Trên 20 người, chênh lệch BA trung bình theo chiều CH12 trừ CH123 là −1,97 pp. Khoảng ước lượng mô tả ghép cặp [−4,33; +0,20] pp chứa 0 (dòng `CH12,BA` trong `metrics/paired_descriptive.csv` [17]). Kết quả chưa đủ để khẳng định ưu thế của ba kênh, cũng chưa chứng minh hai kênh tương đương.
 
 Nhóm giữ A00 làm tham chiếu nghiên cứu: RMS cố định, LDA với xác suất tiên nghiệm theo dữ liệu huấn luyện và chọn lớp có xác suất lớn nhất, không hậu xử lý. Lý do là quy trình lựa chọn mới chưa đáp ứng điều kiện về kích hoạt sai khi nghỉ, dù nhận dạng động tác tốt hơn. Để kiểm tra lỗi kéo dài trong một nghiên cứu sau, cần ghi đoạn nghỉ đủ dài và phân biệt nghỉ đầu lần ghi với nghỉ sau động tác. Đây là yêu cầu thiết kế rút ra từ DS2, chưa phải kết quả đo trên MyoWare.
 
-## Nguồn bổ sung cho Chương 4–6
-
-Các mã [7] và [8] dùng lại danh mục ở cuối [Chương 1–3](BAO_CAO_CUOI_KY_CHUONG_1_3.md). Các mã sau tiếp nối danh mục đó.
-
-11. Nhóm đồ án. [Ozdemir, nhật ký tích lũy W01–W06, v1.5](../research/Ozdemir/weekly_report_06/RESULTS_LOG_v1.5.md), 30/11/2026; [báo cáo tổng kết](../research/Ozdemir/weekly_report_06/Ozdemir_Research_Summary_W01-W06.docx).
-12. Nhóm đồ án. [Ozdemir W02, nhật ký W02-E01 đến W02-E05](../research/Ozdemir/weekly_report_02/RESULTS_LOG.md), 25/11/2026; [báo cáo phân tích lỗi](../research/Ozdemir/weekly_report_02/Weekly_Report_02_Ozdemir_4CH_Failure_Analysis.pdf), trang 11–19.
-13. Nhóm đồ án. [Notebook W04](../research/Ozdemir/weekly_report_04/ozdermir-2022-week-4.ipynb), [W05](../research/Ozdemir/weekly_report_05/ozdemir-2022-week-5-hierarchical-classification.ipynb) và [W06](../research/Ozdemir/weekly_report_06/ozdemir-2022-week-6-calibration-robustness.ipynb).
-14. Nhóm đồ án. DS1 bước 0: [báo cáo chia theo lần lặp](../research/DS1/artifacts/emg_pipeline/train_report.json), [tổng hợp LOSO](../research/DS1/artifacts/emg_pipeline/loso/loso_summary.csv), [kiểm định ghép cặp](../research/DS1/artifacts/emg_pipeline/loso/loso_paired_tests.csv), [bảng đối chiếu luận điểm và nguồn](../research/DS1/emg_pipeline/reports/CLAIMS_TO_SOURCES.csv).
-15. Nhóm đồ án. DS1 bước 0b: [danh sách khóa](../research/DS1/emg_pipeline/reports/lockbox.json), [nhật ký E0b](../research/DS1/emg_pipeline/reports/experiments.csv), [bảng so sánh hiệu chuẩn](../research/DS1/artifacts/emg_pipeline/step0b/compare/oracle_vs_global_summary.csv) và [phân tích chẩn đoán](../research/DS1/emg_pipeline/reports/diag_low_subjects.md), 20/12/2026.
-16. Nhóm đồ án. DS2: hồ sơ đối chiếu nguồn [v1.1](../research/DS2/v1.1/) và [v1.2](../research/DS2/v1.2/); khảo sát chuẩn hóa [v1.3](../research/DS2/v1.3/) và xác suất tiên nghiệm [v1.4](../research/DS2/v1.4/).
-17. Nhóm đồ án. DS2, lần chạy `DS2_3CH_v1_5_20261203T061755651917Z`, 03/12/2026: [notebook v1.5](../research/DS2/v1.5/ds2-2025-3ch%20%284%29.ipynb) và [ZIP SUMMARY](../research/DS2/v1.5/DS2_3CH_v1_5_20261203T061755651917Z_SUMMARY.zip). Các bảng sử dụng `metrics/inner_candidates.csv`, `outer_summary.csv`, `outer_guardrails.csv`, `per_subject.csv`, `per_trial.csv`, `rest_context.csv`, `channel_ablation.csv` và `paired_descriptive.csv` trong thư mục `metrics` của lần chạy.
+[Tiếp theo](BAO_CAO_CUOI_KY_CHUONG_7.md) · [Tài liệu tham khảo](BAO_CAO_CUOI_KY_CHUONG_8_10.md#tài-liệu-tham-khảo)

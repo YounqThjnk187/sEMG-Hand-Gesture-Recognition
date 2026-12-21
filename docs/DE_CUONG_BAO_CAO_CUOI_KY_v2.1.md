@@ -1,6 +1,6 @@
 # Đề cương báo cáo tiến độ cuối kỳ — Nhận dạng cử chỉ bàn tay bằng sEMG
 
-**Bản nền v2.1 · 21/12/2026** · [Bản v2 giữ nguyên](DE_CUONG_BAO_CAO_CUOI_KY_v2.md). Chỉ chỉnh lý phạm vi kết quả, nguồn trích dẫn và điều kiện tái lập; không bổ sung thí nghiệm.
+**Bản nền v2.1 · 21/12/2026** · Chỉ chỉnh lý phạm vi kết quả, nguồn trích dẫn và điều kiện tái lập; không bổ sung thí nghiệm.
 
 **Tên đề xuất:** Từ khảo sát xử lý tín hiệu đến kiểm chứng khả năng nhận dạng cử chỉ tay ít kênh trên người dùng mới.
 

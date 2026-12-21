@@ -58,7 +58,7 @@ Sản phẩm của giai đoạn này gồm mã và hồ sơ xử lý dữ liệu
 
 Khi người dùng thực hiện cùng một cử chỉ, biên độ và phân bố tín hiệu giữa các kênh có thể thay đổi theo lực co, tư thế, tiếp xúc điện cực và vị trí đặt. Cần phân biệt hai trường hợp. Nếu tín hiệu trên một kênh chủ yếu thay đổi theo một hệ số khuếch đại, chuẩn hóa biên độ có thể làm giảm chênh lệch. Nếu mẫu hoạt động tương đối giữa các kênh cũng thay đổi, đưa biên độ về cùng thang đo chưa chắc khôi phục được ranh giới giữa các lớp. Đây là lý do nhóm tách thí nghiệm hiệu chuẩn khỏi thí nghiệm thay đổi bộ phân loại.
 
-Chế độ đầu ra của cảm biến cũng quyết định thông tin còn lại cho thuật toán. Tín hiệu RAW giữ dạng dao động trước bước chỉnh lưu; RECT biểu diễn tín hiệu sau chỉnh lưu; ENV biểu diễn đường bao biến thiên chậm hơn. Ví dụ, số lần đổi dấu của một tín hiệu quanh mức tham chiếu có thể mang thông tin về dao động của RAW. Sau chỉnh lưu, thông tin dấu ban đầu không còn nguyên vẹn. Do đó, một bộ đặc trưng được xây dựng cho RAW không thể chuyển nguyên trạng sang ENV mà không kiểm tra lại [1, 9].
+Chế độ đầu ra của cảm biến cũng quyết định thông tin còn lại cho thuật toán. Tín hiệu RAW giữ dạng dao động trước bước chỉnh lưu; RECT biểu diễn tín hiệu sau chỉnh lưu; ENV biểu diễn đường bao biến thiên chậm hơn [18]. Ví dụ, số lần đổi dấu của một tín hiệu quanh mức tham chiếu có thể mang thông tin về dao động của RAW. Sau chỉnh lưu, thông tin dấu ban đầu không còn nguyên vẹn. Do đó, một bộ đặc trưng được xây dựng cho RAW không thể chuyển nguyên trạng sang ENV mà không kiểm tra lại [1, 9].
 
 ### 2.2. Từ cửa sổ tín hiệu đến quyết định
 
@@ -90,22 +90,22 @@ Tại thời điểm báo cáo, nhóm chưa hoàn tất việc xuất dữ liệ
 
 ### 2.4. Độ tin cậy của lệnh và chi phí của việc từ chối
 
-Shinde và cộng sự [4] nghiên cứu hệ thống ba cảm biến MyoWare trên 13 người qua ba phiên. Trong Bảng 9 của bài báo, các tác giả đánh giá nhiều cơ chế ra quyết định trên cùng các cửa sổ kiểm thử. Hai cấu hình ở hai đầu phép so sánh cho thấy vai trò của mẫu số khi diễn giải accuracy.
+**Bảng 3. Sáu nghiên cứu liên quan và cách vận dụng vào thiết kế đánh giá**
 
-**Bảng 3. Quan hệ giữa độ chính xác trên lệnh được phát, tỷ lệ từ chối và độ trễ**
+| Hồ sơ | Phạm vi và giới hạn của kết quả | Cách vận dụng trong đồ án |
+|---|---|---|
+| LR034 [4] | Ba MyoWare, 13 người, ba phiên; có so sánh cơ chế từ chối và bỏ phiếu | Đọc độ chính xác trên lệnh phát cùng độ bao phủ và độ trễ |
+| LR007 [21] | Khi chỉ giữ một phần dự đoán, mức cải thiện phụ thuộc vào tỷ trọng lớp nghỉ | Tách chỉ số trên Active khỏi kết quả chung có Rest |
+| LR033 [22] | Đánh giá trực tuyến phân biệt lỗi lúc nghỉ và khi chuyển động | Theo dõi cả kích hoạt sai lẫn bỏ sót cử chỉ |
+| LR037 [23] | Nhiệm vụ và mẫu số của phép thử ngoại tuyến và trực tuyến khác nhau | Báo cáo riêng phát lại, thời gian tính toán và thu trực tiếp |
+| LR032 [24] | Nhận dạng cử chỉ rời rạc trên người mới, không phải dự đoán liên tục theo cửa sổ | Tách câu hỏi về người mới khỏi câu hỏi về lỗi kéo dài |
+| LR047 [25] | Bản thảo tác giả khảo sát chuyển cử chỉ, độ trễ và tính ổn định; còn chờ đối chiếu phiên bản xuất bản | Phân biệt mốc bắt đầu, kết thúc và vùng cử chỉ ổn định |
 
-| Cấu hình trong nghiên cứu [4] | Cửa sổ bị từ chối | Tỷ lệ đúng trên lệnh được chấp nhận | Trễ trung vị |
-|---|---:|---:|---:|
-| A — Random Forest, phát lệnh cho mọi cửa sổ | 0% | 80,20% | 0,60 s |
-| D — Random Forest, lọc theo độ tin cậy và bỏ phiếu theo thời gian | 18,40% | 95,00% | 1,95 s |
+*Nguồn: ma trận đối chiếu của nhóm [5] và các nguồn ghi trong từng dòng. Đây là các ví dụ phục vụ thiết kế phương pháp, không phải danh sách bài được chọn cuối cùng.*
 
-*Nguồn: Shinde và cộng sự (2026), [Bảng 9, trang 13](https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2026.1864998/pdf#page=13), cấu hình A và D. Đây là kết quả của nghiên cứu liên quan, không phải số đo của nhóm.*
+Shinde và cộng sự [4] so sánh các cơ chế quyết định trên cùng cửa sổ kiểm thử. Theo [Bảng 9, trang 13 của bài gốc](https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2026.1864998/pdf#page=13), cấu hình A dùng Random Forest và phát lệnh cho mọi cửa sổ, đạt tỷ lệ đúng 80,20% với độ trễ trung vị 0,60 s. Cấu hình D thêm lọc theo độ tin cậy và bỏ phiếu theo thời gian, từ chối 18,40% cửa sổ và có độ trễ trung vị 1,95 s.
 
-**Chú thích:** 95,00% là độ chính xác có điều kiện trên các lệnh được chấp nhận, không phải tỷ lệ nhận dạng đúng trên toàn bộ cử chỉ hoặc toàn bộ thời gian hoạt động.
-
-Ở cấu hình A, mọi cửa sổ đều tạo lệnh. Ở cấu hình D, chỉ 81,60% cửa sổ còn lại sau khi từ chối. Độ trễ trung vị cũng tăng thêm 1,35 giây. Trong một giao diện yêu cầu phản hồi nhanh, đây là chi phí phải đánh giá bên cạnh lợi ích giảm lệnh sai.
-
-Một vấn đề liên quan là sự khác nhau giữa đánh giá ngoại tuyến và thao tác trực tuyến. Các nghiên cứu được nhóm đối chiếu ở hồ sơ LR033 và LR037 [5] cho thấy cần làm rõ mốc bắt đầu, kết thúc chuyển động và nhiệm vụ mà người dùng phải thực hiện. Một dự đoán đúng trên đoạn cử chỉ ổn định không cho biết hệ thống có nhận ra lúc người dùng bắt đầu hoặc dừng động tác hay không.
+Ở cấu hình D, **95,00% là tỷ lệ đúng trên các lệnh được chấp nhận**, chỉ bao phủ 81,60% cửa sổ. Không thể coi đây là độ chính xác trên toàn bộ cử chỉ hay toàn bộ thời gian hoạt động. Mức tăng trễ trung vị 1,35 s là chi phí cần cân nhắc khi giao diện yêu cầu phản hồi nhanh.
 
 Từ các kết quả trên, nhóm chọn báo cáo riêng khả năng phân loại, độ bao phủ, lỗi trong vùng nghỉ và thời gian phản hồi. Hướng đánh giá hiệu chuẩn nhẹ giữa các phiên với ba cảm biến vẫn cần được kiểm chứng. Việc sử dụng ba kênh hoặc bỏ phiếu theo thời gian tự nó không đủ để khẳng định tính mới.
 
@@ -214,15 +214,4 @@ Nhóm phân biệt ba tầng bằng chứng. Thứ nhất, **phát lại ngoại
 
 Cách đánh giá trên là cơ sở để đọc ba chương thực nghiệm tiếp theo. Với Ozdemir, trọng tâm là diễn biến của lỗi theo thời gian. Với DS1, trọng tâm là người nào được giữ lại khi kiểm thử. Với DS2, trọng tâm là liệu cải thiện nhận dạng hoạt động có đi kèm mức kích hoạt sai chấp nhận được trong trạng thái nghỉ hay không.
 
-## Nguồn trích dẫn cho Chương 1–3
-
-1. Dương Quốc Thịnh và Trương Quốc Thịnh. [Thuyết minh Đồ án 1](23521498_DuongQuocThinh_23521516_TruongQuocThinh_Baocao.pdf), mục B1–B3.
-2. Dương Quốc Thịnh và Trương Quốc Thịnh. [Slide Đồ án 1](23521498_DuongQuocThinh_23521516_TruongQuocThinh.pdf), 26/05/2026, trang 8–18.
-3. Nhóm đồ án. [LR v2.2 — bảng gốc](../paper/literature/LR_v2.2/README.md), [Pass14](../paper/literature/LR_v2.2/PASS14_HANDOFF.md) và [trạng thái rà soát](../paper/literature/LR_v2.2/EXIT_REGISTER_14.md), 16/12/2026.
-4. Shinde và cộng sự (2026). [Confidence-gated temporal voting for EMG-based prosthetic arm control: a low-cost end-to-end pipeline with quantified rejection behaviour](https://doi.org/10.3389/fresc.2026.1864998). *Frontiers in Rehabilitation Sciences*, Bảng 9, trang 13.
-5. Nhóm đồ án. [Ma trận tổng hợp bằng chứng](../paper/literature/LR_v2.2/EVIDENCE_SYNTHESIS.md), hồ sơ [LR033](https://doi.org/10.3389/fnbot.2017.00051) và [LR037](https://doi.org/10.3390/s21165677).
-6. [Dữ liệu Ozdemir v2](https://doi.org/10.17632/ckwc76xr2z.2); nhóm đồ án, [nhật ký W01–W06](../research/Ozdemir/weekly_report_06/RESULTS_LOG_v1.5.md).
-7. Nhóm đồ án. [Giao thức DS1 và kết quả LOSO](../research/DS1/emg_pipeline/reports/STATUS_AND_ROADMAP.md), [chẩn đoán bước 0b](../research/DS1/emg_pipeline/reports/diag_low_subjects.md).
-8. [Bài mô tả dữ liệu DS1 và DS2](https://doi.org/10.3390/data10120194); nhóm đồ án, [kết quả DS2 v1.0–v1.5](../research/DS2/DS2_RESEARCH_RESULTS.md).
-9. Nhóm đồ án. [Dự thảo giao thức thu và đánh giá](EXPERIMENT_PROTOCOL.md), chưa phê duyệt thu trên người.
-10. Nhóm đồ án. [Nhật ký đo DS1 trên Raspberry Pi](../research/DS1/artifacts/emg_pipeline/Pi_deployment_result.txt).
+[Tiếp theo](BAO_CAO_CUOI_KY_CHUONG_4_6.md) · [Tài liệu tham khảo](BAO_CAO_CUOI_KY_CHUONG_8_10.md#tài-liệu-tham-khảo)
