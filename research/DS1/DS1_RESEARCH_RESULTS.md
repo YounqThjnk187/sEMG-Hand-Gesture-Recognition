@@ -1,5 +1,5 @@
 # DS1 research results
-Status: aggregate-only handoff; scientific and publication review pending. No retraining or independent replication.
+Status: aggregate summary; scientific review pending. No retraining or independent replication during handoff.
 
 ## LOSO baseline — public DS1
 
@@ -13,7 +13,7 @@ The source report describes leave-one-subject-out evaluation across 20 participa
 | MLP | 64.85 | 61.55 |
 | SVM | 63.69 | 60.67 |
 
-During the local handoff the five means were recalculated from the source per-subject rows and matched the source summary to CSV rounding precision. Detailed rows are intentionally not included here.
+During the local handoff the five means were recalculated from the source per-subject rows and matched the [source summary](artifacts/emg_pipeline/loso/loso_summary.csv) to CSV rounding precision.
 
 ## Step 0b — exploratory calibration comparison
 

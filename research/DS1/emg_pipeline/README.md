@@ -333,8 +333,9 @@ trực tiếp trên model production full-data (xem mục 3.1).
 |---|---|---|---|---|---|
 | LDA | 0,735 ± 0,019 | 0,742 | 0,743 | 0,745 | 0,25 |
 | KNN | 0,853 ± 0,017 | 0,864 | 0,865 | 0,887 | 1,3 |
-| **RF** (được chọn) | **0,875 ± 0,018** | **0,918** | **0,918** | **0,914** | 6,1 |
+| RF | 0,875 ± 0,018 | **0,918** | **0,918** | **0,914** | 6,1 |
 | MLP | 0,868 ± 0,015 | 0,896 | 0,896 | 0,903 | 0,14 |
+| SVM (chọn theo CV F1) | **0,876 ± 0,019** | 0,899 | 0,900 | 0,907 | 0,46 |
 
 Ma trận nhầm lẫn của RF (hàng = thật, cột = dự đoán, đơn vị cửa sổ):
 
@@ -373,12 +374,11 @@ Không cặp mô hình nào khác biệt có ý nghĩa (Wilcoxon theo người, 
 Nhận xét:
 - Khi đã có dữ liệu và hiệu chuẩn của người dùng, RF đạt ~92 %. Lỗi chủ yếu là Fist ↔ Middle+ring
   flexion (~9 % cửa sổ của mỗi lớp).
-- Với người mới, mọi mô hình chỉ đạt 63–67 %, và LDA đơn giản tổng quát hóa tốt nhất. Khác biệt giữa người
-  là vấn đề chính, không phải độ phức tạp của mô hình.
-- File `artifacts/emg_pipeline/gesture_model.joblib` hiện tại là **model production RF**: loại mô hình được chọn
-  bằng CV ở lần chạy `--split trial`, rồi fit lại trên 1994 lần lặp / 161.514 cửa sổ hợp lệ của 20 người.
-  Metric ở bảng trên nằm trong `evaluation` của `train_report.json`. Model cũ (RF fit trên 1595 lần lặp train)
-  được sao lưu ở `artifacts/emg_pipeline/backup_before_production_20261123/`.
+- LDA đứng đầu trên một lần chia giữ lại 4 người. Trong LOSO 20 người, RF có accuracy trung bình
+  cao nhất (66,43%), nhưng chưa có bằng chứng về khác biệt có ý nghĩa giữa các cặp mô hình.
+- Theo [báo cáo bước 0](reports/STATUS_AND_ROADMAP.md), bundle fit lại trên 1.994 lần lặp /
+  161.514 cửa sổ là **SVM**, không phải RF như ví dụ đầu ra cũ. `production` chỉ phạm vi fit,
+  không phải phê duyệt triển khai. Xem thêm [chẩn đoán bước 0b](reports/diag_low_subjects.md).
 
 ---
 

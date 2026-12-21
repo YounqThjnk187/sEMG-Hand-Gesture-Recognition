@@ -1,6 +1,6 @@
 # sEMG Hand Gesture Recognition
 
-Graduation thesis • 2-member research team • W07 handoff (05/12/2026)
+Graduation thesis • 2-member research team • [Đề cương báo cáo tiến độ cuối kỳ](docs/DE_CUONG_BAO_CAO_CUOI_KY.md)
 
 Mục tiêu: nhận dạng cử chỉ tay bằng 3 MyoWare 2.0, Arduino UNO R3 và Raspberry Pi 4; đánh giá recognition, reliability và edge deployment. Public-dataset experiments không thay thế xác minh phần cứng hoặc nghiên cứu trên người.
 
@@ -9,10 +9,11 @@ Mục tiêu: nhận dạng cử chỉ tay bằng 3 MyoWare 2.0, Arduino UNO R3 v
 | Workstream | Entry point | Status |
 |---|---|---|
 | Ozdemir 4CH | [W01–W06](research/Ozdemir/) | Research reference; review pending |
-| DS1 | [Workspace](research/DS1/) | Tổng hợp kết quả; chờ review evidence và license |
+| DS1 | [Workspace](research/DS1/) | LOSO 20 người; bước 0b trên 16 người, chưa kết luận |
+| Literature | [LR v2.2 Pass14](paper/literature/LR_v2.2/PASS14_HANDOFF.md) | Chưa hoàn tất tìm kiếm và sàng lọc độc lập |
 | DS2 3CH | [Results](research/DS2/DS2_RESEARCH_RESULTS.md) | v1.0–v1.5 technical complete; review pending |
 | MyoWare | [Hardware](hardware/) | W07 bench-only; human acquisition NO-GO |
-| Management | [W07 tracker](project_management/sEMG_Project_Management_16Week_2Members_W07.xlsx) | Proposed plan |
+| Management | [W07 tracker](project_management/sEMG_Project_Management_16Week_2Members.xlsx) | Proposed plan |
 | Shared decisions | [Decisions](docs/RESEARCH_DECISIONS.md) · [Results log](docs/RESULTS_LOG.md) | v1.1 / v1.6 |
 
 ## Repository map
@@ -20,7 +21,7 @@ Mục tiêu: nhận dạng cử chỉ tay bằng 3 MyoWare 2.0, Arduino UNO R3 v
 - `research/`: dataset-specific notebooks, reports, run evidence; keep Ozdemir, DS1, DS2 independent.
 - `docs/`: [context](docs/PROJECT_CONTEXT.md), [protocol](docs/EXPERIMENT_PROTOCOL.md), shared decisions, results, literature and planning guides.
 - `project_management/`: current tracker and archived versions.
-- `hardware/`, `src/`, `configs/`, `tests/`: acquisition and deployment implementation.
+- `hardware/`, `src/`, `configs/`, `tests/`: reserved for acquisition and deployment; DS1 code and tests live under [DS1](research/DS1/).
 - `experiments/`: future MyoWare run manifests and approved non-sensitive summaries.
 - `paper/`: manuscript and figures; `software/`: original starter package.
 - `data/`, `models/`: local storage placeholders; do not commit raw data or model exports by default.

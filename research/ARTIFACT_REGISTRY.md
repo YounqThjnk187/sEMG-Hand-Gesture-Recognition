@@ -14,6 +14,6 @@ Existing ZIP LFS pointers verified at original commit `5a294f43241d2c8761eb10eac
 | `research/Ozdemir/weekly_report_06/Ozdemir_4CH_Weekly06_v13_20261130T073047035337Z_SUMMARY.zip` | 3988721 | `3b28a37d3de75fde01a11a05d032ff0f885e79b95cf49caf50e21f70c417a549` |
 | `software/sEMG_ML_Baseline_Starter_v0.1.zip` | 12059 | `16615f67be59e119117f01c24189e4ab6e987d00fff955defa786f12abe82935` |
 
-DS2 notebooks and AUDIT/FULL/SUMMARY archives were absent from the original Git tree; register approved copies or external storage references later. For new entries record run ID, version, size, SHA-256, storage location, license and reviewer.
+Current [DS2 inventory](DS2/README.md): five notebooks, two AUDIT and six FULL/SUMMARY archives. These are not covered by the historical checksum table above. For new entries record run ID, version, size, SHA-256, storage location, license and reviewer.
 
-DS1 aggregate-only handoff: source `myoware_hand_gesture` commit `f90b8feebfad640c4c6ed36ec3257040aeff4d5d`. Detailed source evidence remains on local branch `research/ds1-sync`, not on this branch. See [DS1](DS1/README.md). Privacy, scientific and license review pending; do not publish detailed evidence without review.
+Initial DS1 aggregate handoff: source `myoware_hand_gesture` commit `f90b8feebfad640c4c6ed36ec3257040aeff4d5d`. The [current DS1 workspace](DS1/README.md) also contains code and detailed results. See the [experiment log](DS1/emg_pipeline/reports/experiments.csv) for run-specific provenance, including uncommitted changes at Step 0b.

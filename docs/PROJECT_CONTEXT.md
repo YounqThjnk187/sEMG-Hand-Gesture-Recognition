@@ -28,7 +28,7 @@ Chưa phê duyệt wiring, nguồn, cách ly điện, pinout, output mode RAW/RE
 - Deadline, ngân sách, kỹ năng và thời gian rảnh A/B: TBD.
 - Gesture set, sensor placement, số subject/session/trial: TBD.
 - Nguồn dữ liệu, giấy phép, phê duyệt đạo đức và cơ chế lưu trữ: TBD.
-- Chưa cung cấp kết quả đo, source code, dataset hoặc nghiên cứu đã duyệt.
+- Đã có [mã và bằng chứng thực nghiệm trên dữ liệu công khai](../research/). Chưa có xác nhận thu dữ liệu MyoWare trên người theo giao thức được duyệt.
 - 30 điện cực là tồn kho khai báo, không phải số phiên đo đã tính. Cần tính tiêu hao theo cấu hình và hướng dẫn nhà sản xuất.
 
 ## Quy tắc trạng thái
